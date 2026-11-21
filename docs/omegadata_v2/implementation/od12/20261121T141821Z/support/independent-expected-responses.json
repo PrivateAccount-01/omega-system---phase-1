@@ -1,0 +1,24 @@
+{
+  "classification": "NON_MARKET_STRUCTURAL_CONTROL",
+  "independent_literal_fields": {
+    "publication_namespace": "NON_MARKET_TEST",
+    "financial_eligible": false,
+    "observation_revision_ids": [
+      "revision-0",
+      "revision-1",
+      "revision-2"
+    ],
+    "decimal_values": [
+      "0",
+      "1.2500",
+      null
+    ],
+    "third_value_state": "UNAVAILABLE",
+    "future_value_absent": "2.0001",
+    "multiple_revision_before": "3.1250",
+    "multiple_revision_after": "6.2500"
+  },
+  "immutable_id_assertions": "Actual release/dataset/manifest must equal exact OD10/OD11 fixture identities, not invented constant release IDs",
+  "source": "tests/unit/test_od12_consumer.py literal assertions",
+  "authentic_financial_validation": false
+}

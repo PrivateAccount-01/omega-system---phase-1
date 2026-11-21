@@ -1,0 +1,194 @@
+{
+  "job": "consumerperf",
+  "exit_code": 0,
+  "counts": {},
+  "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+  "measurements": [
+    {
+      "anonymous_records": 10,
+      "setup_seconds": 2.644394497999997,
+      "release_resolution": {
+        "seconds": 0.07096783399993001,
+        "captured_store_read_calls": 6,
+        "captured_store_bytes": 43190
+      },
+      "manifest_verification": {
+        "seconds": 0.008391962000018793,
+        "captured_store_read_calls": 2,
+        "captured_store_bytes": 19813
+      },
+      "single_record": {
+        "seconds": 0.12361027299994021,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 109757
+      },
+      "first_page": {
+        "seconds": 0.1613918680000097,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 109757
+      },
+      "next_page": null,
+      "provenance": {
+        "seconds": 0.11541814700001396,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 109757
+      },
+      "serialization_seconds": 0.0001375859999370732,
+      "serialized_page_bytes": 10143,
+      "Arrow_export": {
+        "seconds": 0.20237299600000824,
+        "captured_store_read_calls": 28,
+        "captured_store_bytes": 196137
+      },
+      "export_bytes": 7840,
+      "repeat_request": {
+        "seconds": 0.10551101300006849,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 109757
+      },
+      "page_size": 10,
+      "returned_rows": 10,
+      "total_eligible_rows": 10,
+      "files_verified": 1,
+      "files_scanned": 1,
+      "peak_rss_kib": 189416
+    },
+    {
+      "anonymous_records": 100,
+      "setup_seconds": 0.7174399450000237,
+      "release_resolution": {
+        "seconds": 0.15984080500004438,
+        "captured_store_read_calls": 6,
+        "captured_store_bytes": 46940
+      },
+      "manifest_verification": {
+        "seconds": 0.02879986099992493,
+        "captured_store_read_calls": 2,
+        "captured_store_bytes": 21686
+      },
+      "single_record": {
+        "seconds": 0.34300645400003305,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 119134
+      },
+      "first_page": {
+        "seconds": 0.2891798509999717,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 119134
+      },
+      "next_page": {
+        "seconds": 0.2922958330000256,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 119134
+      },
+      "provenance": {
+        "seconds": 0.24560661100008474,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 119134
+      },
+      "serialization_seconds": 0.00028311599999142345,
+      "serialized_page_bytes": 10192,
+      "Arrow_export": {
+        "seconds": 0.4668468610000218,
+        "captured_store_read_calls": 28,
+        "captured_store_bytes": 213014
+      },
+      "export_bytes": 7840,
+      "repeat_request": {
+        "seconds": 0.2627725099999907,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 119134
+      },
+      "page_size": 10,
+      "returned_rows": 10,
+      "total_eligible_rows": 100,
+      "files_verified": 1,
+      "files_scanned": 1,
+      "peak_rss_kib": 196328
+    },
+    {
+      "anonymous_records": 1000,
+      "setup_seconds": 2.8641553209999984,
+      "release_resolution": {
+        "seconds": 0.9510516539999117,
+        "captured_store_read_calls": 6,
+        "captured_store_bytes": 79130
+      },
+      "manifest_verification": {
+        "seconds": 0.09275058500008981,
+        "captured_store_read_calls": 2,
+        "captured_store_bytes": 37779
+      },
+      "single_record": {
+        "seconds": 1.6514889380000568,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 199611
+      },
+      "first_page": {
+        "seconds": 1.4675639719999936,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 199611
+      },
+      "next_page": {
+        "seconds": 1.7833358909999788,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 199611
+      },
+      "provenance": {
+        "seconds": 2.1807363389999637,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 199611
+      },
+      "serialization_seconds": 0.0001832560000138983,
+      "serialized_page_bytes": 10193,
+      "Arrow_export": {
+        "seconds": 3.531026326000074,
+        "captured_store_read_calls": 28,
+        "captured_store_bytes": 357871
+      },
+      "export_bytes": 7840,
+      "repeat_request": {
+        "seconds": 2.3452713899999935,
+        "captured_store_read_calls": 16,
+        "captured_store_bytes": 199611
+      },
+      "page_size": 10,
+      "returned_rows": 10,
+      "total_eligible_rows": 1000,
+      "files_verified": 1,
+      "files_scanned": 1,
+      "peak_rss_kib": 236108
+    }
+  ],
+  "universe_filter": {
+    "members": 1,
+    "seconds": 0.13876339699993423,
+    "snapshot": "90730011e220bff55a68ef4b2be3633ef9a07c51535a427713de9e974b12779d"
+  },
+  "boundary": {
+    "backend": "bwrap+seccomp/v1",
+    "worker_namespaces": {
+      "mnt": "mnt:[4026532222]",
+      "net": "net:[4026532227]",
+      "pid": "pid:[4026532225]",
+      "user": "user:[4026532291]"
+    },
+    "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+    "verified": true,
+    "source_mounts": "EXACT_READ_ONLY",
+    "no_new_privs": true,
+    "seccomp_mode": 2
+  },
+  "authentic_financial_rows_verified": 0,
+  "read_measurement_scope": "CanonicalStore descriptor reads; excludes SQLite/catalog/publication-manifest IO",
+  "limits": {
+    "maximum_rows": 100000,
+    "maximum_files": 64
+  },
+  "limitations": [
+    "Anonymous bookkeeping only; no exchange-scale throughput claim",
+    "Full integrity verification retained for every request; no persistent authorization cache",
+    "PIT keyset page response is deterministic; bounded dataset scope may be decoded again per page",
+    "No network listener or production capability"
+  ]
+}

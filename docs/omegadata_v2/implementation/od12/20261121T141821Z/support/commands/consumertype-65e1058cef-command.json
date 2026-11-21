@@ -1,0 +1,33 @@
+{
+  "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumertype-65e1058cef-manifest.json",
+    "--manifest-sha256",
+    "e1acf443c17ac6357ec7f7f3785590e1102d4878eab40510d27a5a004ac28875",
+    "--policy",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumertype-65e1058cef-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od12-20261121T141821Z/consumertype-65e1058cef/output"
+  ],
+  "start_utc": "2026-11-21T14:43:28.542340+00:00",
+  "end_utc": "2026-11-21T14:43:39.114468+00:00",
+  "seconds": 10.572121160000002,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "consumertype",
+    "exit_code": 1,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "scripts/od12_structural_experiments.py:47: error: Returning Any from function declared to return \"bytes\"  [no-any-return]\nsrc/omegadata/consumer/service.py:495: error: Generator has incompatible item type \"bool | str | Any\"; expected \"str\"  [misc]\nFound 2 errors in 2 files (checked 8 source files)\n"
+  },
+  "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+  "source_manifest_sha256": "e1acf443c17ac6357ec7f7f3785590e1102d4878eab40510d27a5a004ac28875"
+}

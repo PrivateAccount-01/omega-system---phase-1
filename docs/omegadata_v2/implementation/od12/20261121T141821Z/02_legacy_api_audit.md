@@ -1,0 +1,5 @@
+# Existing API audit
+
+Confirmed by pinned source inspection: legacy api/main.py imports/constructs operational services including ReleaseManager and settings; lifespan initializes DB. _read_release_dataset constructs deterministic release-directory Parquet paths. The release-price branch supplies confidence1.0 and zero exclusions without OD11 admission. Universe filtering is effective-date only; /releases/latest uses the legacy manager. Settings has the change-me default key. These remain LEGACY_RISK_RETAINED and must be retired, guarded or replaced before production integration.
+
+REUSE: OD10 Query, manifest/file verification/read-only catalog; OD11 exact approved-release/current refusal; OD08 pinned snapshot replay. WRAP: NON_MARKET_CONTROL to CONTROL and AUDIT only. OPT_IN_REPLACEMENT: new factory/service. BLOCKED_EXTERNAL: authentic consumer/publication authority. Thirteen exact source files/symbols and bounded call-site hits are recorded in support/audit-inventory.json. No legacy manager was constructed by OD12; the legacy application remains unchanged.

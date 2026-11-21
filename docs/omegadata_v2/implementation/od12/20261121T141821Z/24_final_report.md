@@ -1,0 +1,9 @@
+# OD12 final engineering report
+
+Reviewed HEAD `840b23f61e5be61ebda3a5948bda5ab300d1c36f`. Exact 70-file upstream delivery and 3,871 baseline identities retained. Nine new files implement contracts, scoped authority,central release/dataset resolution,temporal/universe queries,pagination,typed serialization,JSON/Arrow export and six-route read-only factory. [Source](source/) and [79-file combined patch](support/implementation.patch) are delivered with exact byte replay. Applied snapshot `/home/parilrupani/omega-od12-20261121T141821Z/staged/repo`; original application unchanged.
+
+Fresh focused: 57 passed. Engineering A:1,618 passed,12 skipped,exit0. Unchanged non-realdata diagnostic:1,618 passed,4 failed,12 skipped,4 deselected,exit1. Four failures exactly B; C executed0. OD11:62;OD10:106;OD09:83;OD08 dependency37/original92;OD07 original100/final84;OD06 identity66/foundation87;OD05 parser170passed/1skipped. Ruff,full-source mypy,consumer/benchmark mypy,pip check,compileall pass. Consumer statement coverage 86.76%,branch coverage 67.20%. Actual red/green logs and containment probes retained.
+
+Structural 10/100/1000-row controls measure resolution,integrity,queries,pagination,provenance,serialization,export,repeated requests and exact universe filter. Per-page verification/rescan remains measured cost; no market-scale claim. No unresolved P0/P1 identified in tested scope.
+
+OD12_ENGINEERING_OVERALL:PASS for isolated code-only contracts. Authentic financial consumer validation BLOCKED_REAL_DATA;production API authorization NOT_GRANTED;production data/original integration BLOCKED. OD13 code-only readiness READY,execution NOT_GRANTED. Authentic rows verified: 0. No original financial payload access,source-policy change,production listener,integration,signing,warehouse sync,trading,commit,push,merge or OD13 execution.

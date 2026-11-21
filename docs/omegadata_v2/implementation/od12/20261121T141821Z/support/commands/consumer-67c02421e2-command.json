@@ -1,0 +1,236 @@
+{
+  "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumer-67c02421e2-manifest.json",
+    "--manifest-sha256",
+    "549d0e55baa09f32fa2c0cac7e2c34224388bc31d10b50a17e145f697afb0248",
+    "--policy",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumer-67c02421e2-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od12-20261121T141821Z/consumer-67c02421e2/output"
+  ],
+  "start_utc": "2026-11-21T14:30:03.456797+00:00",
+  "end_utc": "2026-11-21T14:30:10.384532+00:00",
+  "seconds": 6.927731272,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "consumer",
+    "exit_code": 1,
+    "counts": {
+      "failed": 35,
+      "passed": 1
+    },
+    "reports": [
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C01]",
+        "outcome": "failed",
+        "reason": "case = 'C01', tmp_path = PosixPath('/work/job/tmp/test_contract_C01_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8cb410>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C02]",
+        "outcome": "failed",
+        "reason": "case = 'C02', tmp_path = PosixPath('/work/job/tmp/test_contract_C02_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c9ac0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C03]",
+        "outcome": "failed",
+        "reason": "case = 'C03', tmp_path = PosixPath('/work/job/tmp/test_contract_C03_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c9700>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C04]",
+        "outcome": "failed",
+        "reason": "case = 'C04', tmp_path = PosixPath('/work/job/tmp/test_contract_C04_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89a750>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C05]",
+        "outcome": "failed",
+        "reason": "case = 'C05', tmp_path = PosixPath('/work/job/tmp/test_contract_C05_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89b3e0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C06]",
+        "outcome": "failed",
+        "reason": "case = 'C06', tmp_path = PosixPath('/work/job/tmp/test_contract_C06_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8ef980>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C07]",
+        "outcome": "failed",
+        "reason": "case = 'C07', tmp_path = PosixPath('/work/job/tmp/test_contract_C07_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89b6b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C08]",
+        "outcome": "failed",
+        "reason": "case = 'C08', tmp_path = PosixPath('/work/job/tmp/test_contract_C08_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f81d760>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C09]",
+        "outcome": "failed",
+        "reason": "case = 'C09', tmp_path = PosixPath('/work/job/tmp/test_contract_C09_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8b90>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C10]",
+        "outcome": "failed",
+        "reason": "case = 'C10', tmp_path = PosixPath('/work/job/tmp/test_contract_C10_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8c50>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C11]",
+        "outcome": "failed",
+        "reason": "case = 'C11', tmp_path = PosixPath('/work/job/tmp/test_contract_C11_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f68bb60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C12]",
+        "outcome": "failed",
+        "reason": "case = 'C12', tmp_path = PosixPath('/work/job/tmp/test_contract_C12_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2480>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C13]",
+        "outcome": "failed",
+        "reason": "case = 'C13', tmp_path = PosixPath('/work/job/tmp/test_contract_C13_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2c60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C14]",
+        "outcome": "failed",
+        "reason": "case = 'C14', tmp_path = PosixPath('/work/job/tmp/test_contract_C14_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f3fe0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C15]",
+        "outcome": "failed",
+        "reason": "case = 'C15', tmp_path = PosixPath('/work/job/tmp/test_contract_C15_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f0590>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C16]",
+        "outcome": "failed",
+        "reason": "case = 'C16', tmp_path = PosixPath('/work/job/tmp/test_contract_C16_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1fa0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C17]",
+        "outcome": "failed",
+        "reason": "case = 'C17', tmp_path = PosixPath('/work/job/tmp/test_contract_C17_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2db0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C18]",
+        "outcome": "failed",
+        "reason": "case = 'C18', tmp_path = PosixPath('/work/job/tmp/test_contract_C18_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f3d10>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C19]",
+        "outcome": "failed",
+        "reason": "case = 'C19', tmp_path = PosixPath('/work/job/tmp/test_contract_C19_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f33b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C20]",
+        "outcome": "failed",
+        "reason": "case = 'C20', tmp_path = PosixPath('/work/job/tmp/test_contract_C20_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f20f0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C21]",
+        "outcome": "failed",
+        "reason": "case = 'C21', tmp_path = PosixPath('/work/job/tmp/test_contract_C21_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f15b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C22]",
+        "outcome": "failed",
+        "reason": "case = 'C22', tmp_path = PosixPath('/work/job/tmp/test_contract_C22_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f0110>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C23]",
+        "outcome": "failed",
+        "reason": "case = 'C23', tmp_path = PosixPath('/work/job/tmp/test_contract_C23_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1130>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C24]",
+        "outcome": "failed",
+        "reason": "case = 'C24', tmp_path = PosixPath('/work/job/tmp/test_contract_C24_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8620>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C25]",
+        "outcome": "failed",
+        "reason": "case = 'C25', tmp_path = PosixPath('/work/job/tmp/test_contract_C25_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8dd0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C26]",
+        "outcome": "failed",
+        "reason": "case = 'C26', tmp_path = PosixPath('/work/job/tmp/test_contract_C26_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89bf80>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C27]",
+        "outcome": "failed",
+        "reason": "case = 'C27', tmp_path = PosixPath('/work/job/tmp/test_contract_C27_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e13d0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C28]",
+        "outcome": "failed",
+        "reason": "case = 'C28', tmp_path = PosixPath('/work/job/tmp/test_contract_C28_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e2de0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C29]",
+        "outcome": "failed",
+        "reason": "case = 'C29', tmp_path = PosixPath('/work/job/tmp/test_contract_C29_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e2420>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C30]",
+        "outcome": "failed",
+        "reason": "case = 'C30', tmp_path = PosixPath('/work/job/tmp/test_contract_C30_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e1250>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C31]",
+        "outcome": "failed",
+        "reason": "case = 'C31', tmp_path = PosixPath('/work/job/tmp/test_contract_C31_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89bb60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C32]",
+        "outcome": "failed",
+        "reason": "case = 'C32', tmp_path = PosixPath('/work/job/tmp/test_contract_C32_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8710>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C33]",
+        "outcome": "failed",
+        "reason": "case = 'C33', tmp_path = PosixPath('/work/job/tmp/test_contract_C33_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f16d0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C34]",
+        "outcome": "failed",
+        "reason": "case = 'C34', tmp_path = PosixPath('/work/job/tmp/test_contract_C34_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2180>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_contract[C35]",
+        "outcome": "failed",
+        "reason": "case = 'C35', tmp_path = PosixPath('/work/job/tmp/test_contract_C35_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1520>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_upstream_production_refusal_unchanged",
+        "outcome": "passed",
+        "reason": null
+      }
+    ],
+    "start_utc": "2026-11-21T14:30:04.798368+00:00",
+    "end_utc": "2026-11-21T14:30:09.635466+00:00",
+    "elapsed_seconds": 4.837108403,
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "stdout_stderr": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.                                     [100%]\n=================================== FAILURES ===================================\n______________________________ test_contract[C01] ______________________________\n\ncase = 'C01', tmp_path = PosixPath('/work/job/tmp/test_contract_C01_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8cb410>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C02] ______________________________\n\ncase = 'C02', tmp_path = PosixPath('/work/job/tmp/test_contract_C02_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c9ac0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C03] ______________________________\n\ncase = 'C03', tmp_path = PosixPath('/work/job/tmp/test_contract_C03_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c9700>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C04] ______________________________\n\ncase = 'C04', tmp_path = PosixPath('/work/job/tmp/test_contract_C04_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89a750>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C05] ______________________________\n\ncase = 'C05', tmp_path = PosixPath('/work/job/tmp/test_contract_C05_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89b3e0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C06] ______________________________\n\ncase = 'C06', tmp_path = PosixPath('/work/job/tmp/test_contract_C06_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8ef980>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C07] ______________________________\n\ncase = 'C07', tmp_path = PosixPath('/work/job/tmp/test_contract_C07_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89b6b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C08] ______________________________\n\ncase = 'C08', tmp_path = PosixPath('/work/job/tmp/test_contract_C08_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f81d760>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C09] ______________________________\n\ncase = 'C09', tmp_path = PosixPath('/work/job/tmp/test_contract_C09_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8b90>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C10] ______________________________\n\ncase = 'C10', tmp_path = PosixPath('/work/job/tmp/test_contract_C10_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8c50>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C11] ______________________________\n\ncase = 'C11', tmp_path = PosixPath('/work/job/tmp/test_contract_C11_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f68bb60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C12] ______________________________\n\ncase = 'C12', tmp_path = PosixPath('/work/job/tmp/test_contract_C12_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2480>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C13] ______________________________\n\ncase = 'C13', tmp_path = PosixPath('/work/job/tmp/test_contract_C13_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2c60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C14] ______________________________\n\ncase = 'C14', tmp_path = PosixPath('/work/job/tmp/test_contract_C14_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f3fe0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C15] ______________________________\n\ncase = 'C15', tmp_path = PosixPath('/work/job/tmp/test_contract_C15_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f0590>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C16] ______________________________\n\ncase = 'C16', tmp_path = PosixPath('/work/job/tmp/test_contract_C16_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1fa0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C17] ______________________________\n\ncase = 'C17', tmp_path = PosixPath('/work/job/tmp/test_contract_C17_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2db0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C18] ______________________________\n\ncase = 'C18', tmp_path = PosixPath('/work/job/tmp/test_contract_C18_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f3d10>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C19] ______________________________\n\ncase = 'C19', tmp_path = PosixPath('/work/job/tmp/test_contract_C19_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f33b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C20] ______________________________\n\ncase = 'C20', tmp_path = PosixPath('/work/job/tmp/test_contract_C20_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f20f0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C21] ______________________________\n\ncase = 'C21', tmp_path = PosixPath('/work/job/tmp/test_contract_C21_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f15b0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C22] ______________________________\n\ncase = 'C22', tmp_path = PosixPath('/work/job/tmp/test_contract_C22_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f0110>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C23] ______________________________\n\ncase = 'C23', tmp_path = PosixPath('/work/job/tmp/test_contract_C23_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1130>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C24] ______________________________\n\ncase = 'C24', tmp_path = PosixPath('/work/job/tmp/test_contract_C24_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8620>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C25] ______________________________\n\ncase = 'C25', tmp_path = PosixPath('/work/job/tmp/test_contract_C25_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8dd0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C26] ______________________________\n\ncase = 'C26', tmp_path = PosixPath('/work/job/tmp/test_contract_C26_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89bf80>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C27] ______________________________\n\ncase = 'C27', tmp_path = PosixPath('/work/job/tmp/test_contract_C27_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e13d0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C28] ______________________________\n\ncase = 'C28', tmp_path = PosixPath('/work/job/tmp/test_contract_C28_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e2de0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C29] ______________________________\n\ncase = 'C29', tmp_path = PosixPath('/work/job/tmp/test_contract_C29_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e2420>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C30] ______________________________\n\ncase = 'C30', tmp_path = PosixPath('/work/job/tmp/test_contract_C30_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8e1250>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C31] ______________________________\n\ncase = 'C31', tmp_path = PosixPath('/work/job/tmp/test_contract_C31_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f89bb60>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C32] ______________________________\n\ncase = 'C32', tmp_path = PosixPath('/work/job/tmp/test_contract_C32_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8c8710>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C33] ______________________________\n\ncase = 'C33', tmp_path = PosixPath('/work/job/tmp/test_contract_C33_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f16d0>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C34] ______________________________\n\ncase = 'C34', tmp_path = PosixPath('/work/job/tmp/test_contract_C34_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f2180>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n______________________________ test_contract[C35] ______________________________\n\ncase = 'C35', tmp_path = PosixPath('/work/job/tmp/test_contract_C35_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x79244f8f1520>\n\n    @pytest.mark.parametrize('case',[f'C{i:02}' for i in range(1,36)])\n    def test_contract(case,tmp_path,monkeypatch):\n>       from omegadata.consumer.contracts import ConsumerError\nE       ModuleNotFoundError: No module named 'omegadata.consumer'\n\ntests/unit/test_od12_consumer.py:58: ModuleNotFoundError\n=========================== short test summary info ============================\nFAILED tests/unit/test_od12_consumer.py::test_contract[C01] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C02] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C03] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C04] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C05] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C06] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C07] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C08] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C09] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C10] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C11] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C12] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C13] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C14] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C15] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C16] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C17] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C18] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C19] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C20] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C21] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C22] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C23] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C24] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C25] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C26] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C27] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C28] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C29] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C30] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C31] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C32] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C33] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C34] - ModuleNotFoundE...\nFAILED tests/unit/test_od12_consumer.py::test_contract[C35] - ModuleNotFoundE...\n35 failed, 1 passed in 3.00s\n",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+  "source_manifest_sha256": "549d0e55baa09f32fa2c0cac7e2c34224388bc31d10b50a17e145f697afb0248"
+}

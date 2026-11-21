@@ -1,0 +1,5 @@
+# Access time and historical decision time
+
+access_at concerns publication availability and cannot exceed trusted now. decision_known_at concerns historical facts; it must be aware and no later than access_at or the pinned release knowledge cutoff. UTC normalization is explicit. Calendar date fields accept only YYYY-MM-DD, refusing timestamp coercion. Unsupported cutoffs refuse rather than silently widening scope.
+
+A later publication may replay earlier information. historical_information_replay and actual_historical_publication_availability are separate; the latter checks actual OD11 publication at decision time and capability interval. OD10 filters known/published/observed facts and inactive revisions. Future/superseded revision identifiers are redacted in retrospective exclusions. Provenance lists only eligible selected-page lineage; whole-manifest digests identify integrity context, not earlier-known financial facts. Literal tests replay two knowledge revisions within one pinned dataset and preserve results after later commits.

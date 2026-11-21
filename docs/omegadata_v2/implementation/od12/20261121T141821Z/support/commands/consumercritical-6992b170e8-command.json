@@ -1,0 +1,65 @@
+{
+  "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-6992b170e8-manifest.json",
+    "--manifest-sha256",
+    "46a8c3c96441bdc040027825fa572865924243fe7d6eab694ac444a0a7312e4f",
+    "--policy",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-6992b170e8-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od12-20261121T141821Z/consumercritical-6992b170e8/output"
+  ],
+  "start_utc": "2026-11-21T14:46:46.800233+00:00",
+  "end_utc": "2026-11-21T14:46:55.468339+00:00",
+  "seconds": 8.668078186000002,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "consumercritical",
+    "exit_code": 1,
+    "counts": {
+      "failed": 2
+    },
+    "reports": [
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_calendar_date_is_not_silently_a_timestamp",
+        "outcome": "failed",
+        "reason": "tmp_path = PosixPath('/work/job/tmp/test_calendar_date_is_not_sile0')\n\n    def test_calendar_date_is_not_silently_a_timestamp(tmp_path):\n        e=build(tmp_path)\n        r=get(e,{**e.query,'valid_from':D.isoformat()+'T00:00:00Z'})\n>       assert r.status_code==422\nE       assert 200 == 422\nE        +  where 200 = <Response [200 OK]>.status_code\n\ntests/unit/test_od12_consumer.py:639: AssertionError"
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_untrusted_reason_text_cannot_disclose_internal_paths",
+        "outcome": "failed",
+        "reason": "tmp_path = PosixPath('/work/job/tmp/test_untrusted_reason_text_can0')\n\n    def test_untrusted_reason_text_cannot_disclose_internal_paths(tmp_path):\n        e=build(tmp_path,(record(hard_block_reasons=('/home/private-owner/secret-control',)),))\n        r=get(e)\n>       assert r.status_code==403 and 'private-owner' not in r.text\nE       assert (200 == 403)\nE        +  where 200 = <Response [200 OK]>.status_code\n\ntests/unit/test_od12_consumer.py:659: AssertionError"
+      }
+    ],
+    "start_utc": "2026-11-21T14:46:48.264119+00:00",
+    "end_utc": "2026-11-21T14:46:54.615345+00:00",
+    "elapsed_seconds": 6.351231829,
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "stdout_stderr": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_calendar_date_is_not_silently_a_timestamp ________________\n\ntmp_path = PosixPath('/work/job/tmp/test_calendar_date_is_not_sile0')\n\n    def test_calendar_date_is_not_silently_a_timestamp(tmp_path):\n        e=build(tmp_path)\n        r=get(e,{**e.query,'valid_from':D.isoformat()+'T00:00:00Z'})\n>       assert r.status_code==422\nE       assert 200 == 422\nE        +  where 200 = <Response [200 OK]>.status_code\n\ntests/unit/test_od12_consumer.py:639: AssertionError\n__________ test_untrusted_reason_text_cannot_disclose_internal_paths ___________\n\ntmp_path = PosixPath('/work/job/tmp/test_untrusted_reason_text_can0')\n\n    def test_untrusted_reason_text_cannot_disclose_internal_paths(tmp_path):\n        e=build(tmp_path,(record(hard_block_reasons=('/home/private-owner/secret-control',)),))\n        r=get(e)\n>       assert r.status_code==403 and 'private-owner' not in r.text\nE       assert (200 == 403)\nE        +  where 200 = <Response [200 OK]>.status_code\n\ntests/unit/test_od12_consumer.py:659: AssertionError\n=========================== short test summary info ============================\nFAILED tests/unit/test_od12_consumer.py::test_calendar_date_is_not_silently_a_timestamp\nFAILED tests/unit/test_od12_consumer.py::test_untrusted_reason_text_cannot_disclose_internal_paths\n2 failed in 4.28s\n",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+  "source_manifest_sha256": "46a8c3c96441bdc040027825fa572865924243fe7d6eab694ac444a0a7312e4f"
+}

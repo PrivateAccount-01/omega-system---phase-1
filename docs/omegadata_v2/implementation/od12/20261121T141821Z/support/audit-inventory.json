@@ -1,0 +1,1291 @@
+{
+  "audit": [
+    {
+      "source_path": "src/omegadata/api/main.py",
+      "sha256": "d582f178772a1a0e91dc46255c996cbc2324fc91b3de52c98ab5e7ddfcc182a2",
+      "symbols": [
+        {
+          "name": "lifespan",
+          "line": 43
+        },
+        {
+          "name": "PriceOut",
+          "line": 63
+        },
+        {
+          "name": "PriceResponse",
+          "line": 78
+        },
+        {
+          "name": "ReviewOut",
+          "line": 91
+        },
+        {
+          "name": "ReviewResolutionIn",
+          "line": 102
+        },
+        {
+          "name": "ReprocessCompletionIn",
+          "line": 108
+        },
+        {
+          "name": "PublicationBlockOut",
+          "line": 118
+        },
+        {
+          "name": "PublicationStatusOut",
+          "line": 126
+        },
+        {
+          "name": "ReleaseOut",
+          "line": 136
+        },
+        {
+          "name": "_get_db",
+          "line": 151
+        },
+        {
+          "name": "_require_api_key",
+          "line": 159
+        },
+        {
+          "name": "_resolve_exchange",
+          "line": 167
+        },
+        {
+          "name": "_merge_ranges",
+          "line": 179
+        },
+        {
+          "name": "_read_release_dataset",
+          "line": 186
+        },
+        {
+          "name": "_release_record_or_404",
+          "line": 193
+        },
+        {
+          "name": "_release_to_out",
+          "line": 200
+        },
+        {
+          "name": "observe_requests",
+          "line": 217
+        },
+        {
+          "name": "health",
+          "line": 236
+        },
+        {
+          "name": "terminal_ui",
+          "line": 241
+        },
+        {
+          "name": "metrics",
+          "line": 249
+        },
+        {
+          "name": "slo_status",
+          "line": 254
+        },
+        {
+          "name": "implementation_audit",
+          "line": 269
+        },
+        {
+          "name": "implementation_test_results",
+          "line": 277
+        },
+        {
+          "name": "get_prices",
+          "line": 291
+        },
+        {
+          "name": "get_prices_audit",
+          "line": 404
+        },
+        {
+          "name": "get_universe",
+          "line": 457
+        },
+        {
+          "name": "get_open_reviews",
+          "line": 484
+        },
+        {
+          "name": "resolve_review",
+          "line": 502
+        },
+        {
+          "name": "complete_reprocess",
+          "line": 528
+        },
+        {
+          "name": "get_release_readiness",
+          "line": 554
+        },
+        {
+          "name": "get_latest_release",
+          "line": 565
+        },
+        {
+          "name": "get_release",
+          "line": 577
+        },
+        {
+          "name": "get_release_manifest",
+          "line": 582
+        },
+        {
+          "name": "get_release_quality",
+          "line": 588
+        },
+        {
+          "name": "get_release_lineage",
+          "line": 594
+        },
+        {
+          "name": "get_release_quality_alias",
+          "line": 600
+        },
+        {
+          "name": "get_fii_dii",
+          "line": 605
+        },
+        {
+          "name": "get_india_vix",
+          "line": 619
+        },
+        {
+          "name": "get_benchmark_series",
+          "line": 633
+        },
+        {
+          "name": "get_futures",
+          "line": 653
+        },
+        {
+          "name": "get_options",
+          "line": 677
+        },
+        {
+          "name": "publication_status",
+          "line": 703
+        }
+      ],
+      "classification": "LEGACY_RISK_RETAINED",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/config.py",
+      "sha256": "f61f7cdb0386cc74b5e949508363b19860f5efa485aba75a22ad91054631baf8",
+      "symbols": [
+        {
+          "name": "Settings",
+          "line": 7
+        }
+      ],
+      "classification": "LEGACY_RISK_RETAINED",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/domain.py",
+      "sha256": "cd1c00b0763c034f8a0178195dd2e9a53816e893758e429c0711e35527a7bbba",
+      "symbols": [
+        {
+          "name": "InstrumentType",
+          "line": 6
+        },
+        {
+          "name": "Exchange",
+          "line": 22
+        },
+        {
+          "name": "CorporateActionType",
+          "line": 28
+        },
+        {
+          "name": "ConfidenceLevel",
+          "line": 51
+        },
+        {
+          "name": "DiscontinuityCategory",
+          "line": 57
+        },
+        {
+          "name": "ValidationResult",
+          "line": 63
+        },
+        {
+          "name": "QueryContext",
+          "line": 69
+        },
+        {
+          "name": "ReviewBlockScope",
+          "line": 78
+        },
+        {
+          "name": "ReviewDecision",
+          "line": 84
+        },
+        {
+          "name": "PublicationState",
+          "line": 90
+        },
+        {
+          "name": "ReleaseProfile",
+          "line": 95
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/track_b/release_manager.py",
+      "sha256": "a36e461b09f3c2e79da9185a892445f38c8048a05c0294772263d5c2d0fcb9e3",
+      "symbols": [
+        {
+          "name": "ReleaseBuildResult",
+          "line": 36
+        },
+        {
+          "name": "_repo_root",
+          "line": 47
+        },
+        {
+          "name": "_relative_repo_path",
+          "line": 51
+        },
+        {
+          "name": "_load_profile_matrix",
+          "line": 58
+        },
+        {
+          "name": "ReleaseManager",
+          "line": 66
+        },
+        {
+          "name": "__init__",
+          "line": 67
+        },
+        {
+          "name": "_sha256",
+          "line": 74
+        },
+        {
+          "name": "_dataset_path",
+          "line": 77
+        },
+        {
+          "name": "_write_dataset",
+          "line": 82
+        },
+        {
+          "name": "_build_release_id",
+          "line": 92
+        },
+        {
+          "name": "_gpg_command",
+          "line": 96
+        },
+        {
+          "name": "_to_wsl_path",
+          "line": 111
+        },
+        {
+          "name": "_gpg_home",
+          "line": 119
+        },
+        {
+          "name": "_gpg_args",
+          "line": 124
+        },
+        {
+          "name": "_gpg_env",
+          "line": 136
+        },
+        {
+          "name": "_ensure_gpg_key",
+          "line": 142
+        },
+        {
+          "name": "_sign_manifest",
+          "line": 191
+        },
+        {
+          "name": "verify_signature",
+          "line": 218
+        },
+        {
+          "name": "_frame_from_rows",
+          "line": 239
+        },
+        {
+          "name": "_export_adjusted_equity",
+          "line": 242
+        },
+        {
+          "name": "_export_universe",
+          "line": 268
+        },
+        {
+          "name": "_export_participant_flows",
+          "line": 289
+        },
+        {
+          "name": "_export_indices",
+          "line": 307
+        },
+        {
+          "name": "_export_futures_contracts",
+          "line": 333
+        },
+        {
+          "name": "_export_futures_eod",
+          "line": 350
+        },
+        {
+          "name": "_export_continuous_futures",
+          "line": 378
+        },
+        {
+          "name": "_export_options_contracts",
+          "line": 404
+        },
+        {
+          "name": "_export_options_eod",
+          "line": 422
+        },
+        {
+          "name": "_build_quality_report",
+          "line": 452
+        },
+        {
+          "name": "_build_lineage_report",
+          "line": 470
+        },
+        {
+          "name": "build_release",
+          "line": 494
+        },
+        {
+          "name": "get_release_record",
+          "line": 587
+        },
+        {
+          "name": "get_latest_release_record",
+          "line": 590
+        }
+      ],
+      "classification": "LEGACY_RISK_RETAINED",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/track_b/release_readiness.py",
+      "sha256": "32242761d57c80edfd4af756bbd020039fe824e8872bb9d61c8db34ad46ff581",
+      "symbols": [
+        {
+          "name": "ReadinessCheck",
+          "line": 20
+        },
+        {
+          "name": "_repo_root",
+          "line": 26
+        },
+        {
+          "name": "_read_json",
+          "line": 30
+        },
+        {
+          "name": "_probe_summary_score",
+          "line": 37
+        },
+        {
+          "name": "_load_best_probe_artifact",
+          "line": 51
+        },
+        {
+          "name": "_load_policy",
+          "line": 76
+        },
+        {
+          "name": "ReleaseReadinessService",
+          "line": 157
+        },
+        {
+          "name": "evaluate",
+          "line": 158
+        },
+        {
+          "name": "_resolve_release_record",
+          "line": 391
+        },
+        {
+          "name": "_release_checks",
+          "line": 406
+        },
+        {
+          "name": "_adjusted_ohlcv_check",
+          "line": 510
+        },
+        {
+          "name": "_artifact_check",
+          "line": 536
+        }
+      ],
+      "classification": "LEGACY_RISK_RETAINED",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/canonical_storage/contracts.py",
+      "sha256": "f94cbe5a2ea45f4e50a33dffc8d55b7db8d061ff28a777cd23c214ab12f3c23f",
+      "symbols": [
+        {
+          "name": "StorageError",
+          "line": 15
+        },
+        {
+          "name": "fingerprint",
+          "line": 21
+        },
+        {
+          "name": "token",
+          "line": 25
+        },
+        {
+          "name": "timestamp",
+          "line": 30
+        },
+        {
+          "name": "Observation",
+          "line": 38
+        },
+        {
+          "name": "DatasetDefinition",
+          "line": 191
+        },
+        {
+          "name": "Query",
+          "line": 217
+        },
+        {
+          "name": "QueryResult",
+          "line": 251
+        },
+        {
+          "name": "__init__",
+          "line": 16
+        },
+        {
+          "name": "__post_init__",
+          "line": 91
+        },
+        {
+          "name": "__post_init__",
+          "line": 203
+        },
+        {
+          "name": "__post_init__",
+          "line": 232
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/canonical_storage/store.py",
+      "sha256": "1164dc212e8761bc531f969a5411a80a574e57102036797bcd799293bc820070",
+      "symbols": [
+        {
+          "name": "canonical",
+          "line": 70
+        },
+        {
+          "name": "digest",
+          "line": 74
+        },
+        {
+          "name": "fsync_dir",
+          "line": 78
+        },
+        {
+          "name": "safe_ancestors",
+          "line": 86
+        },
+        {
+          "name": "safe_fd",
+          "line": 94
+        },
+        {
+          "name": "CanonicalStore",
+          "line": 110
+        },
+        {
+          "name": "__init__",
+          "line": 111
+        },
+        {
+          "name": "transaction",
+          "line": 180
+        },
+        {
+          "name": "close",
+          "line": 192
+        },
+        {
+          "name": "domain_registry",
+          "line": 195
+        },
+        {
+          "name": "operation_version",
+          "line": 198
+        },
+        {
+          "name": "_read",
+          "line": 204
+        },
+        {
+          "name": "_install",
+          "line": 228
+        },
+        {
+          "name": "verify_file",
+          "line": 236
+        },
+        {
+          "name": "_verified_file",
+          "line": 239
+        },
+        {
+          "name": "manifest",
+          "line": 298
+        },
+        {
+          "name": "verify",
+          "line": 315
+        },
+        {
+          "name": "commit",
+          "line": 338
+        },
+        {
+          "name": "query",
+          "line": 606
+        },
+        {
+          "name": "select_version",
+          "line": 611
+        },
+        {
+          "name": "selected_version",
+          "line": 625
+        },
+        {
+          "name": "convert_version",
+          "line": 634
+        },
+        {
+          "name": "impact",
+          "line": 660
+        },
+        {
+          "name": "orphans",
+          "line": 719
+        },
+        {
+          "name": "pin_domain",
+          "line": 739
+        },
+        {
+          "name": "read_domain",
+          "line": 832
+        },
+        {
+          "name": "query_join",
+          "line": 860
+        },
+        {
+          "name": "rollback_empty",
+          "line": 900
+        },
+        {
+          "name": "pin_source_observations",
+          "line": 929
+        },
+        {
+          "name": "pin_comparison_scope",
+          "line": 937
+        },
+        {
+          "name": "admit_comparison_scope",
+          "line": 956
+        },
+        {
+          "name": "setup",
+          "line": 149
+        },
+        {
+          "name": "fault",
+          "line": 406
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/canonical_storage/query.py",
+      "sha256": "bdc90ef7c6d8df8b951561070c55506a0ee455843df4c76722596b239e3fe28c",
+      "symbols": [
+        {
+          "name": "query_dataset",
+          "line": 17
+        },
+        {
+          "name": "aggregate_scalar",
+          "line": 89
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/publication/contracts.py",
+      "sha256": "a7d91e01ea35c81dd071a933c1e936d61e2df708c35cc2fb23de11c363be3ee9",
+      "symbols": [
+        {
+          "name": "PublicationError",
+          "line": 31
+        },
+        {
+          "name": "at",
+          "line": 35
+        },
+        {
+          "name": "digest",
+          "line": 41
+        },
+        {
+          "name": "bytes_digest",
+          "line": 45
+        },
+        {
+          "name": "bounded",
+          "line": 49
+        },
+        {
+          "name": "halfopen",
+          "line": 54
+        },
+        {
+          "name": "DomainRule",
+          "line": 63
+        },
+        {
+          "name": "ReleaseProfilePolicy",
+          "line": 72
+        },
+        {
+          "name": "ObservationScope",
+          "line": 137
+        },
+        {
+          "name": "DatasetPin",
+          "line": 158
+        },
+        {
+          "name": "MetadataScope",
+          "line": 168
+        },
+        {
+          "name": "Exclusion",
+          "line": 179
+        },
+        {
+          "name": "ReleaseCandidate",
+          "line": 187
+        },
+        {
+          "name": "BlockScope",
+          "line": 225
+        },
+        {
+          "name": "CheckClaim",
+          "line": 240
+        },
+        {
+          "name": "ReleaseEvidence",
+          "line": 248
+        },
+        {
+          "name": "ReadinessCheck",
+          "line": 281
+        },
+        {
+          "name": "DatasetAccounting",
+          "line": 293
+        },
+        {
+          "name": "ReadinessEvaluation",
+          "line": 302
+        },
+        {
+          "name": "ReleaseManifest",
+          "line": 332
+        },
+        {
+          "name": "ReleaseApproval",
+          "line": 369
+        },
+        {
+          "name": "SignatureReceipt",
+          "line": 394
+        },
+        {
+          "name": "WarehouseReceipt",
+          "line": 404
+        },
+        {
+          "name": "ApprovedRelease",
+          "line": 419
+        },
+        {
+          "name": "control_profile",
+          "line": 433
+        },
+        {
+          "name": "control_evidence",
+          "line": 448
+        },
+        {
+          "name": "__post_init__",
+          "line": 99
+        },
+        {
+          "name": "digest",
+          "line": 132
+        },
+        {
+          "name": "__post_init__",
+          "line": 147
+        },
+        {
+          "name": "__post_init__",
+          "line": 204
+        },
+        {
+          "name": "digest",
+          "line": 216
+        },
+        {
+          "name": "candidate_id",
+          "line": 220
+        },
+        {
+          "name": "__post_init__",
+          "line": 231
+        },
+        {
+          "name": "__post_init__",
+          "line": 264
+        },
+        {
+          "name": "artifact_digest",
+          "line": 272
+        },
+        {
+          "name": "digest",
+          "line": 276
+        },
+        {
+          "name": "digest",
+          "line": 315
+        },
+        {
+          "name": "eligible",
+          "line": 319
+        },
+        {
+          "name": "financial_eligible",
+          "line": 327
+        },
+        {
+          "name": "digest",
+          "line": 356
+        },
+        {
+          "name": "release_id",
+          "line": 360
+        },
+        {
+          "name": "canonical_bytes",
+          "line": 364
+        },
+        {
+          "name": "digest",
+          "line": 389
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/publication/repository.py",
+      "sha256": "3e8af7af650469faa8d67ba43bdc76de37654743aedde0d6ae1dcdf4c6fcc8cc",
+      "symbols": [
+        {
+          "name": "PublicationRepository",
+          "line": 77
+        },
+        {
+          "name": "__init__",
+          "line": 78
+        },
+        {
+          "name": "_schema_check",
+          "line": 138
+        },
+        {
+          "name": "transaction",
+          "line": 145
+        },
+        {
+          "name": "close",
+          "line": 157
+        },
+        {
+          "name": "_put",
+          "line": 160
+        },
+        {
+          "name": "_get",
+          "line": 183
+        },
+        {
+          "name": "_event",
+          "line": 199
+        },
+        {
+          "name": "register_profile",
+          "line": 224
+        },
+        {
+          "name": "capture_scope",
+          "line": 237
+        },
+        {
+          "name": "_capture_dataset",
+          "line": 257
+        },
+        {
+          "name": "dataset_pin",
+          "line": 273
+        },
+        {
+          "name": "create_candidate",
+          "line": 280
+        },
+        {
+          "name": "add_evidence",
+          "line": 302
+        },
+        {
+          "name": "_dataset_checks",
+          "line": 309
+        },
+        {
+          "name": "_compute",
+          "line": 431
+        },
+        {
+          "name": "evaluate",
+          "line": 629
+        },
+        {
+          "name": "admit_evaluation",
+          "line": 647
+        },
+        {
+          "name": "_manifest_model",
+          "line": 682
+        },
+        {
+          "name": "build_manifest",
+          "line": 708
+        },
+        {
+          "name": "admit_manifest",
+          "line": 720
+        },
+        {
+          "name": "read_manifest",
+          "line": 749
+        },
+        {
+          "name": "authorize_control",
+          "line": 764
+        },
+        {
+          "name": "control_action_authority",
+          "line": 831
+        },
+        {
+          "name": "_current",
+          "line": 846
+        },
+        {
+          "name": "_chronology",
+          "line": 852
+        },
+        {
+          "name": "_revoked",
+          "line": 860
+        },
+        {
+          "name": "_validate_promotion",
+          "line": 869
+        },
+        {
+          "name": "_operation_retry",
+          "line": 906
+        },
+        {
+          "name": "promote_release",
+          "line": 918
+        },
+        {
+          "name": "resolve",
+          "line": 1029
+        },
+        {
+          "name": "revoke",
+          "line": 1098
+        },
+        {
+          "name": "rollback",
+          "line": 1141
+        },
+        {
+          "name": "block_candidate",
+          "line": 1217
+        },
+        {
+          "name": "transition",
+          "line": 1233
+        },
+        {
+          "name": "rollback_empty",
+          "line": 1248
+        },
+        {
+          "name": "metadata_pin",
+          "line": 1276
+        },
+        {
+          "name": "setup",
+          "line": 114
+        },
+        {
+          "name": "fail",
+          "line": 344
+        },
+        {
+          "name": "check",
+          "line": 455
+        },
+        {
+          "name": "fault",
+          "line": 950
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/publication/authority.py",
+      "sha256": "9a6df1832235c651e72104c7033acc10449709e2a14d2b473dd787c0dbd0e502",
+      "symbols": [
+        {
+          "name": "approval_allowed",
+          "line": 12
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/universe/contracts.py",
+      "sha256": "3cded9e0059e51eeea3bc3810c26e3cd0e3a67d26f0b2dd1ecb020592f345454",
+      "symbols": [
+        {
+          "name": "UniverseDefinition",
+          "line": 29
+        },
+        {
+          "name": "MembershipRevision",
+          "line": 68
+        },
+        {
+          "name": "CoverageTransition",
+          "line": 142
+        },
+        {
+          "name": "UniverseCoverage",
+          "line": 151
+        },
+        {
+          "name": "AvailabilityPolicy",
+          "line": 206
+        },
+        {
+          "name": "AvailabilityObservation",
+          "line": 215
+        },
+        {
+          "name": "LiquidityPolicy",
+          "line": 264
+        },
+        {
+          "name": "ObservationScope",
+          "line": 304
+        },
+        {
+          "name": "EligibilityPolicy",
+          "line": 330
+        },
+        {
+          "name": "UniverseContext",
+          "line": 349
+        },
+        {
+          "name": "MemberDecision",
+          "line": 376
+        },
+        {
+          "name": "UniverseSnapshot",
+          "line": 392
+        },
+        {
+          "name": "RankingCandidate",
+          "line": 431
+        },
+        {
+          "name": "__post_init__",
+          "line": 44
+        },
+        {
+          "name": "revision_id",
+          "line": 87
+        },
+        {
+          "name": "evidence",
+          "line": 91
+        },
+        {
+          "name": "universe_id",
+          "line": 95
+        },
+        {
+          "name": "__post_init__",
+          "line": 98
+        },
+        {
+          "name": "__post_init__",
+          "line": 175
+        },
+        {
+          "name": "__post_init__",
+          "line": 243
+        },
+        {
+          "name": "__post_init__",
+          "line": 276
+        },
+        {
+          "name": "__post_init__",
+          "line": 315
+        },
+        {
+          "name": "__post_init__",
+          "line": 342
+        },
+        {
+          "name": "__post_init__",
+          "line": 362
+        },
+        {
+          "name": "accounted_count",
+          "line": 414
+        },
+        {
+          "name": "canonical_json",
+          "line": 418
+        },
+        {
+          "name": "snapshot_digest",
+          "line": 422
+        },
+        {
+          "name": "universe_snapshot_id",
+          "line": 426
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    },
+    {
+      "source_path": "src/omegadata/universe/snapshots.py",
+      "sha256": "e0edf81583ee76ab3f45008dcfdeacb1fe306bee5533654a8fc1dfa14c9e3220",
+      "symbols": [
+        {
+          "name": "bindings",
+          "line": 25
+        },
+        {
+          "name": "identity_views",
+          "line": 122
+        },
+        {
+          "name": "get_universe_as_of",
+          "line": 170
+        },
+        {
+          "name": "get_eligible_members",
+          "line": 411
+        },
+        {
+          "name": "explain_member_decision",
+          "line": 415
+        },
+        {
+          "name": "compare_universe_snapshots",
+          "line": 419
+        },
+        {
+          "name": "replay_universe_decisions",
+          "line": 433
+        }
+      ],
+      "classification": "REUSE",
+      "application_execution": "ONLY_ISOLATED_EXPLICIT_TESTS"
+    }
+  ],
+  "receipt_pinned_consumer_search": [
+    {
+      "path": "tests/unit/test_pipeline_and_api.py",
+      "sha256": "a647bb75b396bb27c8c7fc8481c8c58a9ccb13b9912f79074d87c563ef545c4f",
+      "matches": [
+        {
+          "line": 17,
+          "text": "from omegadata.api.main import app"
+        },
+        {
+          "line": 119,
+          "text": "backtest = client.get(\"/prices/INE009A01021?context=BACKTEST&exchange=NSE\")"
+        },
+        {
+          "line": 125,
+          "text": "live = client.get(\"/prices/INE009A01021?context=LIVE_SIGNAL&exchange=NSE\")"
+        },
+        {
+          "line": 796,
+          "text": "response = client.get(\"/prices/INE000A01010\")"
+        },
+        {
+          "line": 848,
+          "text": "response = client.get(\"/prices/INE111A01010\")"
+        },
+        {
+          "line": 890,
+          "text": "blocked = client.get(\"/prices/INE555A01010?exchange=BSE&context=BACKTEST\")"
+        },
+        {
+          "line": 895,
+          "text": "audit = client.get(\"/audit/prices/INE555A01010?exchange=BSE\", headers=headers)"
+        },
+        {
+          "line": 964,
+          "text": "prices = client.get(\"/prices/INE222A01010?exchange=NSE&context=BACKTEST\")"
+        },
+        {
+          "line": 1010,
+          "text": "prices_after = client.get(\"/prices/INE222A01010?exchange=NSE&context=BACKTEST\")"
+        }
+      ]
+    },
+    {
+      "path": "tests/unit/test_validation_policies.py",
+      "sha256": "7bf043d312d10d8cf944e62c9e989dc50ff2621db053512c8ba81d467de5eeea",
+      "matches": [
+        {
+          "line": 12,
+          "text": "from omegadata.api.main import app"
+        }
+      ]
+    },
+    {
+      "path": "src/omegadata/api/main.py",
+      "sha256": "d582f178772a1a0e91dc46255c996cbc2324fc91b3de52c98ab5e7ddfcc182a2",
+      "matches": [
+        {
+          "line": 186,
+          "text": "def _read_release_dataset(release_id: str, dataset_name: str) -> pd.DataFrame:"
+        },
+        {
+          "line": 290,
+          "text": "@app.get(\"/prices/{isin}\", response_model=PriceResponse)"
+        },
+        {
+          "line": 299,
+          "text": "frame = _read_release_dataset(release_id, \"adjusted_equity_bars\")"
+        },
+        {
+          "line": 403,
+          "text": "@app.get(\"/audit/prices/{isin}\", response_model=PriceResponse)"
+        },
+        {
+          "line": 464,
+          "text": "frame = _read_release_dataset(release_id, \"pit_universe_snapshot\")"
+        },
+        {
+          "line": 564,
+          "text": "@app.get(\"/releases/latest\", response_model=ReleaseOut)"
+        },
+        {
+          "line": 570,
+          "text": "record = release_manager.get_latest_release_record(session, profile)"
+        },
+        {
+          "line": 612,
+          "text": "frame = _read_release_dataset(release_id, \"fii_dii_daily\")"
+        },
+        {
+          "line": 626,
+          "text": "frame = _read_release_dataset(release_id, \"india_vix\")"
+        },
+        {
+          "line": 642,
+          "text": "frame = _read_release_dataset(release_id, dataset)"
+        },
+        {
+          "line": 665,
+          "text": "frame = _read_release_dataset(release_id, dataset)"
+        },
+        {
+          "line": 688,
+          "text": "frame = _read_release_dataset(release_id, \"options_eod\")"
+        }
+      ]
+    },
+    {
+      "path": "src/omegadata/track_b/release_manager.py",
+      "sha256": "a36e461b09f3c2e79da9185a892445f38c8048a05c0294772263d5c2d0fcb9e3",
+      "matches": [
+        {
+          "line": 590,
+          "text": "def get_latest_release_record(self, session: Session, profile: ReleaseProfile) -> ReleaseRecord | None:"
+        }
+      ]
+    }
+  ],
+  "original_source_roots_searched": false
+}

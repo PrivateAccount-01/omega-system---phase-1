@@ -1,0 +1,179 @@
+{
+  "commands": {
+    "consumer": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumer-1c6b473707-manifest.json",
+        "--manifest-sha256",
+        "649feeb0fac5b82c860eb1a801d21cf5bfce86560058fffdf87537df1c124543",
+        "--policy",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumer-1c6b473707-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od12-20261121T141821Z/consumer-1c6b473707/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+      "source_manifest_digest": "649feeb0fac5b82c860eb1a801d21cf5bfce86560058fffdf87537df1c124543",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "platform": {
+        "uname": [
+          "Linux",
+          "DESKTOP-G96JGD1",
+          "6.18.58.1-microsoft-standard-WSL2",
+          "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+          "x86_64",
+          "x86_64"
+        ],
+        "python_controller": "3.12.3",
+        "application_runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "execution": "Linux WSL2 bwrap+seccomp; no Windows native certification",
+        "benchmark_load": "Final benchmarks ran alongside two independent isolated regression workers; latency includes local concurrent load",
+        "io_measurement": "CanonicalStore descriptor reads only, excluding catalog and publication-manifest IO"
+      },
+      "start_time": "2026-11-21T14:59:42.224626+00:00",
+      "end_time": "2026-11-21T15:00:29.855568+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 57
+      },
+      "deselected": 0,
+      "not_run": "Real-data C:4",
+      "stderr": "",
+      "evidence_location": "support/commands/consumer-1c6b473707-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532224]",
+          "net": "net:[4026532229]",
+          "pid": "pid:[4026532227]",
+          "user": "user:[4026532292]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "consumercritical": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-832dbb0d08-manifest.json",
+        "--manifest-sha256",
+        "e8ad300e97d12804dfb64b0c10ff41fe33871a5adfa636f168f357b9f488a013",
+        "--policy",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-832dbb0d08-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od12-20261121T141821Z/consumercritical-832dbb0d08/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+      "source_manifest_digest": "e8ad300e97d12804dfb64b0c10ff41fe33871a5adfa636f168f357b9f488a013",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "platform": {
+        "uname": [
+          "Linux",
+          "DESKTOP-G96JGD1",
+          "6.18.58.1-microsoft-standard-WSL2",
+          "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+          "x86_64",
+          "x86_64"
+        ],
+        "python_controller": "3.12.3",
+        "application_runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "execution": "Linux WSL2 bwrap+seccomp; no Windows native certification",
+        "benchmark_load": "Final benchmarks ran alongside two independent isolated regression workers; latency includes local concurrent load",
+        "io_measurement": "CanonicalStore descriptor reads only, excluding catalog and publication-manifest IO"
+      },
+      "start_time": "2026-11-21T14:50:38.243715+00:00",
+      "end_time": "2026-11-21T14:50:47.376957+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 2
+      },
+      "deselected": 0,
+      "not_run": "Real-data C:4",
+      "stderr": "",
+      "evidence_location": "support/commands/consumercritical-832dbb0d08-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532222]",
+          "net": "net:[4026532227]",
+          "pid": "pid:[4026532225]",
+          "user": "user:[4026532291]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "consumertype": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumertype-cfd08a7d0a-manifest.json",
+        "--manifest-sha256",
+        "e04b02302765584b19af9d2975caf898f7f35d4fc27046d82a516f6740f98938",
+        "--policy",
+        "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumertype-cfd08a7d0a-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od12-20261121T141821Z/consumertype-cfd08a7d0a/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+      "source_manifest_digest": "e04b02302765584b19af9d2975caf898f7f35d4fc27046d82a516f6740f98938",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "platform": {
+        "uname": [
+          "Linux",
+          "DESKTOP-G96JGD1",
+          "6.18.58.1-microsoft-standard-WSL2",
+          "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+          "x86_64",
+          "x86_64"
+        ],
+        "python_controller": "3.12.3",
+        "application_runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "execution": "Linux WSL2 bwrap+seccomp; no Windows native certification",
+        "benchmark_load": "Final benchmarks ran alongside two independent isolated regression workers; latency includes local concurrent load",
+        "io_measurement": "CanonicalStore descriptor reads only, excluding catalog and publication-manifest IO"
+      },
+      "start_time": "2026-11-21T14:55:04.217218+00:00",
+      "end_time": "2026-11-21T14:55:17.790801+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "not_run": "Real-data C:4",
+      "stderr": "",
+      "evidence_location": "support/commands/consumertype-cfd08a7d0a-command.json",
+      "boundary": null
+    }
+  },
+  "coverage": {
+    "covered_lines": 544,
+    "num_statements": 627,
+    "covered_branches": 125,
+    "num_branches": 186,
+    "statement_percent": 86.76236044657097,
+    "branch_percent": 67.20430107526882
+  },
+  "oracle": "Literal scalars, explicit member/record IDs and state predicates; upstream expectations unchanged",
+  "authentic_financial_rows_verified": 0
+}

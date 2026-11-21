@@ -1,0 +1,65 @@
+{
+  "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-832dbb0d08-manifest.json",
+    "--manifest-sha256",
+    "e8ad300e97d12804dfb64b0c10ff41fe33871a5adfa636f168f357b9f488a013",
+    "--policy",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/consumercritical-832dbb0d08-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od12-20261121T141821Z/consumercritical-832dbb0d08/output"
+  ],
+  "start_utc": "2026-11-21T14:50:38.243715+00:00",
+  "end_utc": "2026-11-21T14:50:47.376957+00:00",
+  "seconds": 9.133232755999998,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "consumercritical",
+    "exit_code": 0,
+    "counts": {
+      "passed": 2
+    },
+    "reports": [
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_calendar_date_is_not_silently_a_timestamp",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od12_consumer.py::test_untrusted_reason_text_cannot_disclose_internal_paths",
+        "outcome": "passed",
+        "reason": null
+      }
+    ],
+    "start_utc": "2026-11-21T14:50:39.564998+00:00",
+    "end_utc": "2026-11-21T14:50:46.183885+00:00",
+    "elapsed_seconds": 6.618894856999994,
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "stdout_stderr": "..                                                                       [100%]\n2 passed in 4.41s\n",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+  "source_manifest_sha256": "e8ad300e97d12804dfb64b0c10ff41fe33871a5adfa636f168f357b9f488a013"
+}

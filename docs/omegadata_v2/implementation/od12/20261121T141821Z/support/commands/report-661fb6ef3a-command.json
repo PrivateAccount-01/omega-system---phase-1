@@ -1,0 +1,47 @@
+{
+  "cwd": "/home/parilrupani/omega-od12-20261121T141821Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od12-20261121T141821Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/report-661fb6ef3a-manifest.json",
+    "--manifest-sha256",
+    "d02dbd9069849105337f722cfdeaf06b9f26b7d9781be107267bf51a065b217a",
+    "--policy",
+    "/home/parilrupani/omega-od12-20261121T141821Z/logs/report-661fb6ef3a-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od12-20261121T141821Z/report-661fb6ef3a/output"
+  ],
+  "start_utc": "2026-11-21T15:08:33.365742+00:00",
+  "end_utc": "2026-11-21T15:08:35.696548+00:00",
+  "seconds": 2.330734327000073,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "report",
+    "exit_code": 0,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "{\"schema_version\": \"od05.final-report.receipt/v1\", \"files\": [\"00_scope_and_identity.md\", \"01_upstream_adoption_manifest.json\", \"02_legacy_api_audit.md\", \"03_consumer_architecture.md\", \"04_capability_and_purpose_contract.md\", \"05_release_resolution_contract.md\", \"06_temporal_query_contract.md\", \"07_dataset_query_contract.md\", \"08_universe_filter_contract.md\", \"09_response_and_serialization_contract.md\", \"10_pagination_contract.md\", \"11_export_contract.md\", \"12_provenance_and_refusals.md\", \"13_security_and_isolation.md\", \"14_negative_first_tests.md\", \"15_end_to_end_contract_test.md\", \"16_focused_test_results.json\", \"17_full_engineering_matrix.json\", \"18_performance_results.json\", \"19_external_dependencies.json\", \"20_preservation_manifest.json\", \"21_acceptance_matrix.json\", \"22_final_gatekeeper.json\", \"23_od13_dependency_handoff.md\", \"24_final_report.md\"], \"manifest_sha256\": \"738403a8060bbf6517aa850f1d9bf4f551a06180a3cb64eead452daf691fc942\", \"sha256\": {\"00_scope_and_identity.md\": \"e68fc36da816f8e5643b0ee4d58d44641c77213348643ed5a14e35ca0b4473ae\", \"01_upstream_adoption_manifest.json\": \"e7c2419fee55efd73422311d27024c2392b62c545e45c57e5d3d962f8c3830f9\", \"02_legacy_api_audit.md\": \"bbe4450b81cbd0bacabfbb20162106887d6cdf4febb9812cbf835554121723f9\", \"03_consumer_architecture.md\": \"19054f76c156b67572b07ca7987b5522e86f008b9c36184b271735c19fbe0cd4\", \"04_capability_and_purpose_contract.md\": \"39d5e8e8f576706532a5bf65175bcba88ac1c2d78a6a0f9f637ec108782e8356\", \"05_release_resolution_contract.md\": \"4ce97d2827b2ae777f7fae2ecc1d1e730de8f9852642b6fdb9bd995be5bc088d\", \"06_temporal_query_contract.md\": \"3abb8d7f7ba2da1e481368fa8604179ba027c05c8a4fb46809c46ff578265417\", \"07_dataset_query_contract.md\": \"7256b1c163fd46c0ef63de5d53e04baf1ce7791706bae08f4ceadbba0ac38f97\", \"08_universe_filter_contract.md\": \"8c8f505eb9dc76f52288b6b31c1b021e6b49840acb3e3c102b0c8280c266e8d0\", \"09_response_and_serialization_contract.md\": \"7192f5d3f5d93e161ef81deac5273744c28f4a7cc357cfc767a8f9db1a599b36\", \"10_pagination_contract.md\": \"4f4b8944bd731976d5865ddcbb3ecdb31c4305ddff9c36ac6bc34f34c4bc3e66\", \"11_export_contract.md\": \"0a542817ca7d911a7429dbfe7c1e8a75139011fa9e01c3dca51b4358f0d8d8a9\", \"12_provenance_and_refusals.md\": \"369d5f15952a625b431b185d40ce4582d96e8aa735077aabf431fd3a98f85ada\", \"13_security_and_isolation.md\": \"aa81b6549c13c78c3557388a7cad6046624fc0a5014bad1724e26ada5d395e22\", \"14_negative_first_tests.md\": \"627faf513ae84cf3c93324fbfab512bc8b2fe75dada68793343ad608aac43ffd\", \"15_end_to_end_contract_test.md\": \"508a377b3d1f428f27a43ad215f17942b660fb0d3d076877ffcdfe1fbc403fd2\", \"16_focused_test_results.json\": \"f9719dee5363aefc12f7236d8c2caf0767b6203af2b763c5e34ca766496937ab\", \"17_full_engineering_matrix.json\": \"91dd3143060f5120cd260e9e8d18113fe632732d4cc2cc209806f9c76a502457\", \"18_performance_results.json\": \"8906daff5b0004e512370eaad11a13b430f3e3a6dcea0f11173c608930115a16\", \"19_external_dependencies.json\": \"be4cd5059cd143af878eac07b6a8d42641d6ba4422845da5535c0e859aa37994\", \"20_preservation_manifest.json\": \"25606d854ab7d108c16b73bc9ea4daf29edbc1700f7f4bfc55bca1de1bf5e429\", \"21_acceptance_matrix.json\": \"f741ead2b2d69d2f948f8410555b2fc6227d2eccff5d0b545d78b0476c9aec43\", \"22_final_gatekeeper.json\": \"d9066203a32efd5c0292d44489ff934e3b14cfe498b51aa8ba0eab025e1291cb\", \"23_od13_dependency_handoff.md\": \"847c697bdaee4ba67e41551944fa1ef221532a65fd529bf491f08d009982e303\", \"24_final_report.md\": \"b5e4f5a107d2d55a3c9925276860d5235cd6f45f99e4df61ff18991f20ea5681\"}, \"boundary\": {\"backend\": \"bwrap+seccomp/v1\", \"worker_namespaces\": {\"mnt\": \"mnt:[4026532222]\", \"net\": \"net:[4026532227]\", \"pid\": \"pid:[4026532225]\", \"user\": \"user:[4026532291]\"}, \"outside_canary\": \"/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY\", \"verified\": true, \"source_mounts\": \"EXACT_READ_ONLY\", \"no_new_privs\": true, \"seccomp_mode\": 2}, \"git_calls\": 0, \"original_repository_mounted\": false}",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od12-20261121T141821Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "840b23f61e5be61ebda3a5948bda5ab300d1c36f",
+  "source_manifest_sha256": "d02dbd9069849105337f722cfdeaf06b9f26b7d9781be107267bf51a065b217a"
+}
