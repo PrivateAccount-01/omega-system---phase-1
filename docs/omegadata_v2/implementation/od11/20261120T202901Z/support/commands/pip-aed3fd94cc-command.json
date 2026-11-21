@@ -1,0 +1,55 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/pip-aed3fd94cc-manifest.json",
+    "--manifest-sha256",
+    "a32aa9c23c06ac712f8dff2101661dbf4ea9e83ab5afb25cf03bdefe00e299cb",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/pip-aed3fd94cc-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/pip-aed3fd94cc/output"
+  ],
+  "start_utc": "2026-11-20T21:03:17.073837+00:00",
+  "end_utc": "2026-11-20T21:03:21.654749+00:00",
+  "seconds": 4.58090674999994,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "pip",
+    "start_utc": "2026-11-20T21:03:20.601677+00:00",
+    "end_utc": "2026-11-20T21:03:21.569811+00:00",
+    "elapsed_seconds": 0.9681252880000102,
+    "exit_code": 0,
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "No broken requirements found.\n",
+    "collected": [],
+    "reports": [],
+    "deselected": [],
+    "counts": {},
+    "guard_denials": {},
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532221]",
+        "net": "net:[4026532226]",
+        "pid": "pid:[4026532224]",
+        "user": "user:[4026532290]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "a32aa9c23c06ac712f8dff2101661dbf4ea9e83ab5afb25cf03bdefe00e299cb"
+}

@@ -1,0 +1,321 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11-ba7eb836fb-manifest.json",
+    "--manifest-sha256",
+    "2575fe5a112155d733b4e70ee2cd46e539d5359981dfc1b7577afff7c9369ed6",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11-ba7eb836fb-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/od11-ba7eb836fb/output"
+  ],
+  "start_utc": "2026-11-20T20:36:01.123536+00:00",
+  "end_utc": "2026-11-20T20:36:07.226161+00:00",
+  "seconds": 6.102623043000001,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "od11",
+    "exit_code": 1,
+    "counts": {
+      "failed": 51,
+      "passed": 2
+    },
+    "reports": [
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[P01]",
+        "outcome": "failed",
+        "reason": "group = 'P01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[P02]",
+        "outcome": "failed",
+        "reason": "group = 'P02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[P03]",
+        "outcome": "failed",
+        "reason": "group = 'P03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[P04]",
+        "outcome": "failed",
+        "reason": "group = 'P04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[C01]",
+        "outcome": "failed",
+        "reason": "group = 'C01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[C02]",
+        "outcome": "failed",
+        "reason": "group = 'C02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[C03]",
+        "outcome": "failed",
+        "reason": "group = 'C03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[C04]",
+        "outcome": "failed",
+        "reason": "group = 'C04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[E01]",
+        "outcome": "failed",
+        "reason": "group = 'E01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[E02]",
+        "outcome": "failed",
+        "reason": "group = 'E02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[E03]",
+        "outcome": "failed",
+        "reason": "group = 'E03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[E04]",
+        "outcome": "failed",
+        "reason": "group = 'E04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[F01]",
+        "outcome": "failed",
+        "reason": "group = 'F01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[F02]",
+        "outcome": "failed",
+        "reason": "group = 'F02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[F03]",
+        "outcome": "failed",
+        "reason": "group = 'F03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[F04]",
+        "outcome": "failed",
+        "reason": "group = 'F04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[G01]",
+        "outcome": "failed",
+        "reason": "group = 'G01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[G02]",
+        "outcome": "failed",
+        "reason": "group = 'G02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[G03]",
+        "outcome": "failed",
+        "reason": "group = 'G03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[G04]",
+        "outcome": "failed",
+        "reason": "group = 'G04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[G05]",
+        "outcome": "failed",
+        "reason": "group = 'G05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[R01]",
+        "outcome": "failed",
+        "reason": "group = 'R01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[R02]",
+        "outcome": "failed",
+        "reason": "group = 'R02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[R03]",
+        "outcome": "failed",
+        "reason": "group = 'R03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[R04]",
+        "outcome": "failed",
+        "reason": "group = 'R04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[R05]",
+        "outcome": "failed",
+        "reason": "group = 'R05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[A01]",
+        "outcome": "failed",
+        "reason": "group = 'A01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[A02]",
+        "outcome": "failed",
+        "reason": "group = 'A02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[A03]",
+        "outcome": "failed",
+        "reason": "group = 'A03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[A04]",
+        "outcome": "failed",
+        "reason": "group = 'A04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[S01]",
+        "outcome": "failed",
+        "reason": "group = 'S01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[S02]",
+        "outcome": "failed",
+        "reason": "group = 'S02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[S03]",
+        "outcome": "failed",
+        "reason": "group = 'S03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[W01]",
+        "outcome": "failed",
+        "reason": "group = 'W01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[W02]",
+        "outcome": "failed",
+        "reason": "group = 'W02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[W03]",
+        "outcome": "failed",
+        "reason": "group = 'W03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T01]",
+        "outcome": "failed",
+        "reason": "group = 'T01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T02]",
+        "outcome": "failed",
+        "reason": "group = 'T02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T03]",
+        "outcome": "failed",
+        "reason": "group = 'T03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T04]",
+        "outcome": "failed",
+        "reason": "group = 'T04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T05]",
+        "outcome": "failed",
+        "reason": "group = 'T05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[T06]",
+        "outcome": "failed",
+        "reason": "group = 'T06'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T06_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[B01]",
+        "outcome": "failed",
+        "reason": "group = 'B01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[B02]",
+        "outcome": "failed",
+        "reason": "group = 'B02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[B03]",
+        "outcome": "failed",
+        "reason": "group = 'B03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[B04]",
+        "outcome": "failed",
+        "reason": "group = 'B04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[B05]",
+        "outcome": "failed",
+        "reason": "group = 'B05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[I01]",
+        "outcome": "failed",
+        "reason": "group = 'I01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[I02]",
+        "outcome": "failed",
+        "reason": "group = 'I02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[I03]",
+        "outcome": "failed",
+        "reason": "group = 'I03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_publication_contract[I04]",
+        "outcome": "failed",
+        "reason": "group = 'I04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError"
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_legacy_release_id_collision_is_retained_not_promoted",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od11_publication.py::test_legacy_future_artifact_acceptance_reproduced",
+        "outcome": "passed",
+        "reason": null
+      }
+    ],
+    "start_utc": "2026-11-20T20:36:02.358313+00:00",
+    "end_utc": "2026-11-20T20:36:06.461089+00:00",
+    "elapsed_seconds": 4.102780256999999,
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "stdout_stderr": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF..                    [100%]\n=================================== FAILURES ===================================\n________________________ test_publication_contract[P01] ________________________\n\ngroup = 'P01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[P02] ________________________\n\ngroup = 'P02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[P03] ________________________\n\ngroup = 'P03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[P04] ________________________\n\ngroup = 'P04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_P04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[C01] ________________________\n\ngroup = 'C01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[C02] ________________________\n\ngroup = 'C02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[C03] ________________________\n\ngroup = 'C03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[C04] ________________________\n\ngroup = 'C04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_C04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[E01] ________________________\n\ngroup = 'E01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[E02] ________________________\n\ngroup = 'E02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[E03] ________________________\n\ngroup = 'E03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[E04] ________________________\n\ngroup = 'E04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_E04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[F01] ________________________\n\ngroup = 'F01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[F02] ________________________\n\ngroup = 'F02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[F03] ________________________\n\ngroup = 'F03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[F04] ________________________\n\ngroup = 'F04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_F04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[G01] ________________________\n\ngroup = 'G01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[G02] ________________________\n\ngroup = 'G02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[G03] ________________________\n\ngroup = 'G03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[G04] ________________________\n\ngroup = 'G04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[G05] ________________________\n\ngroup = 'G05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_G05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[R01] ________________________\n\ngroup = 'R01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[R02] ________________________\n\ngroup = 'R02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[R03] ________________________\n\ngroup = 'R03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[R04] ________________________\n\ngroup = 'R04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[R05] ________________________\n\ngroup = 'R05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_R05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[A01] ________________________\n\ngroup = 'A01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[A02] ________________________\n\ngroup = 'A02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[A03] ________________________\n\ngroup = 'A03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[A04] ________________________\n\ngroup = 'A04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_A04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[S01] ________________________\n\ngroup = 'S01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[S02] ________________________\n\ngroup = 'S02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[S03] ________________________\n\ngroup = 'S03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_S03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[W01] ________________________\n\ngroup = 'W01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[W02] ________________________\n\ngroup = 'W02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[W03] ________________________\n\ngroup = 'W03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_W03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T01] ________________________\n\ngroup = 'T01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T02] ________________________\n\ngroup = 'T02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T03] ________________________\n\ngroup = 'T03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T04] ________________________\n\ngroup = 'T04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T05] ________________________\n\ngroup = 'T05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[T06] ________________________\n\ngroup = 'T06'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_T06_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[B01] ________________________\n\ngroup = 'B01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[B02] ________________________\n\ngroup = 'B02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[B03] ________________________\n\ngroup = 'B03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[B04] ________________________\n\ngroup = 'B04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[B05] ________________________\n\ngroup = 'B05'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_B05_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[I01] ________________________\n\ngroup = 'I01'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I01_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[I02] ________________________\n\ngroup = 'I02'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I02_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[I03] ________________________\n\ngroup = 'I03'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I03_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n________________________ test_publication_contract[I04] ________________________\n\ngroup = 'I04'\ntmp_path = PosixPath('/work/job/tmp/test_publication_contract_I04_0')\n\n    @pytest.mark.parametrize('group',GROUPS)\n    def test_publication_contract(group,tmp_path):\n>       from omegadata.publication import contracts as c\nE       ModuleNotFoundError: No module named 'omegadata.publication'\n\ntests/unit/test_od11_publication.py:43: ModuleNotFoundError\n=========================== short test summary info ============================\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[P01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[P02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[P03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[P04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[C01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[C02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[C03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[C04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[E01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[E02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[E03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[E04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[F01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[F02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[F03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[F04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[G01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[G02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[G03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[G04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[G05] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[R01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[R02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[R03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[R04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[R05] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[A01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[A02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[A03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[A04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[S01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[S02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[S03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[W01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[W02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[W03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T05] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[T06] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[B01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[B02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[B03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[B04] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[B05] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[I01] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[I02] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[I03] - ...\nFAILED tests/unit/test_od11_publication.py::test_publication_contract[I04] - ...\n51 failed, 2 passed in 2.51s\n",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "2575fe5a112155d733b4e70ee2cd46e539d5359981dfc1b7577afff7c9369ed6"
+}

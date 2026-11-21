@@ -1,0 +1,33 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-512bf8d974-manifest.json",
+    "--manifest-sha256",
+    "9ff32cdeb309c993ceaa0c1ea9d33019038b4af4524a67c93144ca2e491faebd",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-512bf8d974-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/publicationtype-512bf8d974/output"
+  ],
+  "start_utc": "2026-11-20T20:57:33.042803+00:00",
+  "end_utc": "2026-11-20T20:57:42.920449+00:00",
+  "seconds": 9.877636712999958,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "publicationtype",
+    "exit_code": 1,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "scripts/od11_structural_experiments.py:18: error: Skipping analyzing \"test_od11_publication\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nscripts/od11_structural_experiments.py:18: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports\nFound 1 error in 1 file (checked 9 source files)\n"
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "9ff32cdeb309c993ceaa0c1ea9d33019038b4af4524a67c93144ca2e491faebd"
+}

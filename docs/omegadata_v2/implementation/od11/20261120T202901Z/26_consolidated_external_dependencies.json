@@ -1,0 +1,396 @@
+{
+  "dependencies": [
+    {
+      "affected_financial_gate": "OD05",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "One specifically authorized original NSE_EQUITY_BHAVCOPY archive",
+      "required_reference_artifact": "Independent literal parser field expectations and authenticated schema-era definition",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent literal parser field expectations and authenticated schema-era definition",
+      "required_reviewer_role": "Parser/reference reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD06",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Authenticated security/listing/lifecycle and exchange session documents",
+      "required_reference_artifact": "Independent stable-ID mapping and exact calendar/session expected values",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent stable-ID mapping and exact calendar/session expected values",
+      "required_reviewer_role": "Identity/calendar reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD07",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Authorized action terms and applicable price reference records",
+      "required_reference_artifact": "Independent economics, parameter availability and complete action-history coverage",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent economics, parameter availability and complete action-history coverage",
+      "required_reviewer_role": "Corporate-action/math reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD08",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Authenticated historical constituent snapshots and complete transition records",
+      "required_reference_artifact": "Independent exact identities, methodology and information-availability evidence",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent exact identities, methodology and information-availability evidence",
+      "required_reviewer_role": "Universe/coverage reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD09",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Authorized equivalent same-venue pairs with source lineage",
+      "required_reference_artifact": "Independent discrepancy/calibration sample and validation-period classifications",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent discrepancy/calibration sample and validation-period classifications",
+      "required_reviewer_role": "Reconciliation/calibration reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD10",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Authorized canonical roundtrip corpus from preceding stages",
+      "required_reference_artifact": "Independent exact typed values, bytes/row accounting and full dependencies",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Independent exact typed values, bytes/row accounting and full dependencies",
+      "required_reviewer_role": "Storage/reference reviewer",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_REAL_DATA",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    },
+    {
+      "affected_financial_gate": "OD11",
+      "existing_source_policy": "config/source_rights_policy.v1.json; applicable source-specific pending records, not generic approval",
+      "permitted_purpose": [],
+      "missing_permission_if_any": "All source policies currently PENDING_REVIEW with no permitted operations",
+      "required_original_artifact": "Exact immutable authenticated candidate and all mandatory reports",
+      "required_reference_artifact": "Accountable publication authority, required trusted signature and exact verified warehouse receipt",
+      "publisher_authentication_requirement": "Exact original/source artifact identity authenticated independently; labels and redistributed agreement are insufficient",
+      "independent_expected_value_requirement": "Accountable publication authority, required trusted signature and exact verified warehouse receipt",
+      "required_reviewer_role": "Release authority, independent financial reviewer and warehouse custodian",
+      "required_owner_decision": "Separately authorize bounded artifact access and purpose; preserve incident/platform restrictions",
+      "affected_release_profile": [
+        "equity_core",
+        "equity_plus_sidefeeds",
+        "full_derivatives"
+      ],
+      "current_blocker": "BLOCKED_INPUT_AUTHORITY_SIGNATURE_WAREHOUSE",
+      "minimum_next_owner_action": "Supply the bounded authenticated artifacts, independent expected references and accountable scoped attestation once; reuse across applicable gates"
+    }
+  ],
+  "source_specific_policy_register": [
+    {
+      "source_key": "NSE_EQUITY_BHAVCOPY",
+      "existing_source_policy": "od01-nse_equity_bhavcopy",
+      "policy_revision_hash": "3748506c02f3dd069b865d9522214bc93ab43e6c0f529d9d7f8cc1de86be70e1",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "NSE_FO_BHAVCOPY",
+      "existing_source_policy": "od01-nse_fo_bhavcopy",
+      "policy_revision_hash": "087ab9fb337ba8dd80533b8002d4ed88698c10ed7fcfd3c2b812edc518a5a959",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "BSE_EQUITY_BHAVCOPY",
+      "existing_source_policy": "od01-bse_equity_bhavcopy",
+      "policy_revision_hash": "e377eeab0667add091148092b2b6a94d034a5bd199f4f4d135f783268362471f",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "NSE_FII_DII",
+      "existing_source_policy": "od01-nse_fii_dii",
+      "policy_revision_hash": "1ae701f3c648e5823e789e2b05cfbe8511619ac887d169f2964e0dcc5a54dfee",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "INDIA_VIX",
+      "existing_source_policy": "od01-india_vix",
+      "policy_revision_hash": "c55d354ad11a9a4f183bfb7ef8c6574fe1be7cf52c10848075e77985c54fe7b0",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "NSE_CORPORATE_ACTIONS",
+      "existing_source_policy": "od01-nse_corporate_actions",
+      "policy_revision_hash": "361167256b0601bbb3885baa09b6b1e9479d3084a7fdc7aa772f47411e608f8b",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "BSE_CORPORATE_ACTIONS",
+      "existing_source_policy": "od01-bse_corporate_actions",
+      "policy_revision_hash": "aa9e9aa1579ff5708cc39709fe6d65781c4381d7a4b6432c38ef8e7d7e6ae4f7",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "GDELT",
+      "existing_source_policy": "od01-gdelt",
+      "policy_revision_hash": "1cad0cdd855461cd6a12f242ef447243edac53d1190e4d712bf71bd2dc179ec2",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "RBI_DBIE",
+      "existing_source_policy": "od01-rbi_dbie",
+      "policy_revision_hash": "e0d28e0cd6ab0d920664a4589e80a435dea3a48da8e64dc653334498a4cd1836",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "MOSPI",
+      "existing_source_policy": "od01-mospi",
+      "policy_revision_hash": "b59409a3cac77584869af4890bc07f54c0c37612df4670854758966dd84b4a23",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "AMFI_MONTHLY_PORTFOLIOS",
+      "existing_source_policy": "od01-amfi_monthly_portfolios",
+      "policy_revision_hash": "6f35473cbc81cb6d82228d0c7de026542f294c598bf7bb0f3ca384273be0b440",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "NSE_BULK_BLOCK_DEALS",
+      "existing_source_policy": "od01-nse_bulk_block_deals",
+      "policy_revision_hash": "3eb72953729172d6424a6025fa20fda5ab482798fd0f0f8c98d4e436e477277f",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    },
+    {
+      "source_key": "INSIDER_TRADES",
+      "existing_source_policy": "od01-insider_trades",
+      "policy_revision_hash": "0210f4982a574837657705342b8adacfa586d5b58ccceb83b8af0e8469826e3c",
+      "status": "PENDING_REVIEW",
+      "permitted_purpose": [],
+      "missing_permission": "No operations currently permitted; accountable source-purpose decision required",
+      "publisher_authentication_requirement": "Independently authenticated publisher/document identity and exact original artifact",
+      "required_reviewer_role": "Source-rights owner plus independent domain reviewer",
+      "required_owner_decision": "Bounded inspection/retention/derivation/publication purpose decisions as applicable",
+      "minimum_next_owner_action": "Review the named policy and supply terms, accountable evidence and the precise allowed purpose; no model-generated approval"
+    }
+  ],
+  "prior_consolidated_register": {
+    "dependencies": [
+      {
+        "affected_gate": "OD05",
+        "required_artifact": "Authorized authentic parser corpus and independent literal field references",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Publisher identity and content-inspection purpose",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "OD06",
+        "required_artifact": "Authentic stable identity/lifecycle/calendar records with knowledge time",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Accountable identity and calendar reviewer",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "OD07",
+        "required_artifact": "Authentic action terms, references and complete action history",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Independent economics and identity continuity review",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "OD08",
+        "required_artifact": "Exact historical constituents, transitions and availability evidence",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Independent coverage and methodology reviewer",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "OD09",
+        "required_artifact": "Independent source pairs, lineage and calibration/validation samples",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Authorized tolerance and correction reviewer",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "OD10",
+        "required_artifact": "Authentic permitted storage roundtrip corpus with independently pinned expected typed values",
+        "source_permission": "Existing source-rights registry; inspection, storage and downstream purpose must be independently permitted",
+        "reviewer_requirement": "Reviewed storage purpose, evidence and independent expected bytes/values",
+        "current_status": "BLOCKED_REAL_DATA",
+        "owner_action_required": "Supply the specific authenticated authorized reference and accountable attestation; do not change policy labels merely to pass"
+      },
+      {
+        "affected_gate": "ORIGINAL_CHECKOUT_INTEGRATION",
+        "required_artifact": "Accountable OD05V and OD05XR1 incident dispositions",
+        "current_status": "PENDING_HUMAN_OWNER_REVIEW",
+        "owner_action_required": "Human incident owner disposition; R1 extent remains unknown"
+      },
+      {
+        "affected_gate": "WINDOWS_PLATFORM",
+        "required_artifact": "Approved isolated Windows worker/VM",
+        "current_status": "OS_CAPABILITY_BLOCKED",
+        "owner_action_required": "Provide isolated environment; no repeated Sandbox capability checks"
+      },
+      {
+        "affected_gate": "OD11_EXECUTION",
+        "required_artifact": "Separate explicit phase authorization",
+        "current_status": "NOT_GRANTED",
+        "owner_action_required": "Review handoff and authorize OD11 separately"
+      }
+    ],
+    "archive_metadata_only": {
+      "candidates": 3626,
+      "seed": 3596,
+      "cache": 30,
+      "present": 3626,
+      "size_matched": 3626,
+      "hardlinked": 2760,
+      "single_link": 866,
+      "missing": 0,
+      "fresh_payload_scans": 0
+    },
+    "OD05V_INCIDENT": "PENDING_HUMAN_OWNER_REVIEW",
+    "OD05XR1_INCIDENT": "PENDING_HUMAN_OWNER_REVIEW",
+    "OD05XR1_PAYLOAD_ACCESS": "UNKNOWN_NOT_INDEPENDENTLY_EXCLUDED",
+    "HISTORICAL_FINALIZER": "DO_NOT_RERUN",
+    "authentic_roundtrips": 0
+  },
+  "archive_metadata_only": {
+    "candidate_paths": 3626,
+    "seed": 3596,
+    "cache": 30,
+    "hardlinked_paths": 2760,
+    "single_link_paths": 866,
+    "new_archive_scans": 0,
+    "new_payload_reads": 0,
+    "new_original_payload_hashes": 0
+  },
+  "OD05V": "PENDING_HUMAN_OWNER_REVIEW",
+  "OD05XR1": "PENDING_HUMAN_OWNER_REVIEW",
+  "OD05XR1_PAYLOAD_ACCESS": "UNKNOWN_NOT_INDEPENDENTLY_EXCLUDED",
+  "WINDOWS_NATIVE_ISOLATION": "NOT_VERIFIED",
+  "authentic_financial_rows_verified": 0
+}

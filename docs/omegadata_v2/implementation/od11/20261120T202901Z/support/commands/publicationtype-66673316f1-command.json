@@ -1,0 +1,33 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-66673316f1-manifest.json",
+    "--manifest-sha256",
+    "21fe61ebc0a874a91e4f80c1207e8038353b165e0c8756071c3144d1e44d2f5c",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-66673316f1-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/publicationtype-66673316f1/output"
+  ],
+  "start_utc": "2026-11-20T20:56:41.568508+00:00",
+  "end_utc": "2026-11-20T20:56:51.089610+00:00",
+  "seconds": 9.521080871999999,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "publicationtype",
+    "exit_code": 1,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "src/omegadata/publication/repository.py:260: error: Skipping analyzing \"pyarrow\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nsrc/omegadata/publication/repository.py:261: error: Skipping analyzing \"pyarrow.parquet\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nsrc/omegadata/publication/repository.py:261: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports\nsrc/omegadata/publication/repository.py:407: error: Incompatible types in assignment (expression has type \"Any | None\", variable has type \"dict[str, Any]\")  [assignment]\nsrc/omegadata/publication/repository.py:410: error: \"dict[str, Any]\" has no attribute \"observation_id\"  [attr-defined]\nsrc/omegadata/publication/repository.py:411: error: \"dict[str, Any]\" has no attribute \"security_id\"  [attr-defined]\nsrc/omegadata/publication/repository.py:412: error: \"dict[str, Any]\" has no attribute \"listing_id\"  [attr-defined]\nsrc/omegadata/publication/repository.py:413: error: \"dict[str, Any]\" has no attribute \"known_from\"  [attr-defined]\nsrc/omegadata/publication/repository.py:414: error: \"dict[str, Any]\" has no attribute \"known_from\"  [attr-defined]\nsrc/omegadata/publication/repository.py:732: error: Argument 1 to \"_install\" of \"CanonicalStore\" has incompatible type \"PublicationRepository\"; expected \"CanonicalStore\"  [arg-type]\nsrc/omegadata/publication/repository.py:754: error: Argument 1 to \"_read\" of \"CanonicalStore\" has incompatible type \"PublicationRepository\"; expected \"CanonicalStore\"  [arg-type]\nsrc/omegadata/publication/repository.py:754: error: Argument 2 to \"_read\" of \"CanonicalStore\" has incompatible type \"Any | None\"; expected \"str\"  [arg-type]\nsrc/omegadata/publication/repository.py:756: error: Returning Any from function declared to return \"ReleaseManifest\"  [no-any-return]\nsrc/omegadata/publication/repository.py:918: error: Module \"omegadata.publication.contracts\" does not explicitly export attribute \"token\"  [attr-defined]\nsrc/omegadata/publication/repository.py:1092: error: Module \"omegadata.publication.contracts\" does not explicitly export attribute \"token\"  [attr-defined]\nsrc/omegadata/publication/repository.py:1093: error: Module \"omegadata.publication.contracts\" does not explicitly export attribute \"token\"  [attr-defined]\nsrc/omegadata/publication/repository.py:1135: error: Module \"omegadata.publication.contracts\" does not explicitly export attribute \"token\"  [attr-defined]\nscripts/od11_structural_experiments.py:18: error: Skipping analyzing \"test_od11_publication\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nFound 17 errors in 2 files (checked 9 source files)\n"
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "21fe61ebc0a874a91e4f80c1207e8038353b165e0c8756071c3144d1e44d2f5c"
+}

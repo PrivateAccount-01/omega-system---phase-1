@@ -1,0 +1,47 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/report-029120f4e2-manifest.json",
+    "--manifest-sha256",
+    "1625779f5d81d8fc1b1434ab65916873613d2d35ed88604a7c88b8d1dbd76d74",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/report-029120f4e2-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/report-029120f4e2/output"
+  ],
+  "start_utc": "2026-11-21T13:30:50.134669+00:00",
+  "end_utc": "2026-11-21T13:30:51.744248+00:00",
+  "seconds": 1.6095683900000068,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "report",
+    "exit_code": 0,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "{\"schema_version\": \"od05.final-report.receipt/v1\", \"files\": [\"00_scope_and_identity.md\", \"01_upstream_adoption_manifest.json\", \"02_existing_release_audit.md\", \"03_targeted_dependency_checks.md\", \"04_release_profile_contract.md\", \"05_candidate_and_required_dataset_accounting.md\", \"06_release_evidence_contract.md\", \"07_freshness_and_evaluation_time.md\", \"08_hard_block_engine.md\", \"09_blocking_scope_and_quarantine.md\", \"10_review_and_reprocessing_contract.md\", \"11_release_manifest_contract.md\", \"12_signature_verification_contract.md\", \"13_reviewer_authority_contract.md\", \"14_warehouse_verification_contract.md\", \"15_release_state_machine.md\", \"16_atomic_promotion_protocol.md\"], \"manifest_sha256\": \"8156a6321be1e1799e70d6d142b1ecc061afb2abc3dd3da53e49b5bfdeb577a5\", \"sha256\": {\"00_scope_and_identity.md\": \"469690589ba4ab4476fe5860113350846b9e5c1be060494e0d520e27e52134ef\", \"01_upstream_adoption_manifest.json\": \"0d16e07a84c264b03fefad84a8802e8477105a1cb10abaad28acdbe57c7f570c\", \"02_existing_release_audit.md\": \"605df9d2764dee2528049b5ab97f45cf5fb1c31fb10508c0b146374745978200\", \"03_targeted_dependency_checks.md\": \"03f05cd042a36a4cebb8579edfe182d5cf995ff97497d4238c2488c1db6d164b\", \"04_release_profile_contract.md\": \"a1e5b60ee21b5a94ad2fbaa356515a38d8e811263ad99a24e050dd8b70b94e01\", \"05_candidate_and_required_dataset_accounting.md\": \"7853dc754dbec702c51e616986670ac417a266926cf0f76bdb8027ec8e6c2d1a\", \"06_release_evidence_contract.md\": \"f76c5bd51adea3cd99ff9f1e28c406ebcd69e9d5ad784e27a1a3e0b726db9bed\", \"07_freshness_and_evaluation_time.md\": \"7d8546e71bbf99958a4ac77d503a3763bed3000e6b0070bb22609b3995f6e44a\", \"08_hard_block_engine.md\": \"35a8e45f0162fc495db529d9f441ab25a337980ab54e8c0e719ead8167545959\", \"09_blocking_scope_and_quarantine.md\": \"6b4f316538d7495a150114cdce9b684403704b8027f306d54058a2b152aee17c\", \"10_review_and_reprocessing_contract.md\": \"931916ad2fac66d0e9a197120a11f2f380b0feeb83d2ceae8940ef33b10a7c3d\", \"11_release_manifest_contract.md\": \"09f09504ecbfd9d0ec59227f11c40237e0a38800d0d178345758e1a2dc80ec06\", \"12_signature_verification_contract.md\": \"b80bf48af06d5e80a9d8903d8a7e550917a34abe6a83197844d5d3e128cfa5f3\", \"13_reviewer_authority_contract.md\": \"5b403266db6173e61128c9212c7504cd1affd1e3b56b7664da2078c0dd093575\", \"14_warehouse_verification_contract.md\": \"cf04cc0d6e85d0d399faa410469a80398520429101044c9f261d1e50282a4c8e\", \"15_release_state_machine.md\": \"94a6931040bb6aecabd6dcf87a68570bb4a498327c8e2334d37a71f2b6704c88\", \"16_atomic_promotion_protocol.md\": \"bf772e29ec14f98789fa44231e44e315cafbb7898677e24b1f3c49490f8388fc\"}, \"boundary\": {\"backend\": \"bwrap+seccomp/v1\", \"worker_namespaces\": {\"mnt\": \"mnt:[4026532222]\", \"net\": \"net:[4026532227]\", \"pid\": \"pid:[4026532225]\", \"user\": \"user:[4026532291]\"}, \"outside_canary\": \"/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY\", \"verified\": true, \"source_mounts\": \"EXACT_READ_ONLY\", \"no_new_privs\": true, \"seccomp_mode\": 2}, \"git_calls\": 0, \"original_repository_mounted\": false}",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "1625779f5d81d8fc1b1434ab65916873613d2d35ed88604a7c88b8d1dbd76d74"
+}

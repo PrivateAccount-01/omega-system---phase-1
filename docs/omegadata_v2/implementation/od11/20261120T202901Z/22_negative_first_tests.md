@@ -1,0 +1,7 @@
+# Genuine negative-first chronology
+
+Frozen F01–F30 and test-source identities precede implementation. Initial run:51 failed/2 passed; two legacy defect reproductions passed. The first implementation run exposed missing token import and signature refusal precedence; corrected before53 passed. Five targeted dependency tests then failed before their corresponding contracts were added;58 passed after correction. An independently pinned critical-review test failed before direct upstream proof checking;60 passed afterward. A backdated-promotion test failed before transactional chronology enforcement; final62 passed, including disposable FK/immutable-update/rollback controls.
+
+Original test variants and actual command manifests/logs are preserved. No old financial expected value or source-dependent assertion changed. Concurrent experiment harness failures are also retained: stale input identity was refused by containment, a revocation experiment compared the wrong retained manifest digest, and missing benchmark import was caught by static checks. These were harness defects, not financial evidence. Empty-file unified patch replay initially omitted package __init__; explicit Git new-file headers corrected byte-exact replay. No failing run is represented as passing.
+
+Expected state/accounting and scalar/time boundaries are literal independent assertions. Anonymous controls are not financial source observations or human acceptance. All authentic financial positive paths remain externally blocked.

@@ -1,0 +1,231 @@
+{
+  "status": "FAIL",
+  "records": [
+    {
+      "argv": [
+        "/usr/bin/bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--cap-drop",
+        "ALL",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--symlink",
+        "usr/lib",
+        "/lib",
+        "--symlink",
+        "usr/lib64",
+        "/lib64",
+        "--ro-bind",
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/process-experiments-20261120T205644Z/before_candidate_verification/initial",
+        "/work",
+        "--dir",
+        "/input",
+        "--dir",
+        "/policy",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/stage_only-e08689bf26-manifest.json",
+        "/policy/manifest.json",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/process-experiments-20261120T205644Z/before_candidate_verification/initial-policy.json",
+        "/policy/config.json",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo",
+        "/chunks/0",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "/input/scripts/od05x_isolated_runner.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/worker.py",
+        "/input/scripts/od05x_worker_jobs.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/runtime-inventory.json",
+        "/input/od05x_inputs/runtime-inventory.json",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/tests/unit/test_od11_publication.py",
+        "/input/tests/unit/test_od11_publication.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/__init__.py",
+        "/input/src/omegadata/publication/__init__.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/contracts.py",
+        "/input/src/omegadata/publication/contracts.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/gates.py",
+        "/input/src/omegadata/publication/gates.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/authority.py",
+        "/input/src/omegadata/publication/authority.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/reprocess.py",
+        "/input/src/omegadata/publication/reprocess.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/repository.py",
+        "/input/src/omegadata/publication/repository.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src/omegadata/publication/compatibility.py",
+        "/input/src/omegadata/publication/compatibility.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od11_structural_experiments.py",
+        "/input/scripts/od11_structural_experiments.py",
+        "--ro-bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od11_isolated_jobs.py",
+        "/input/scripts/od11_isolated_jobs.py",
+        "--bind",
+        "/home/parilrupani/omega-od11-20261120T202901Z/process-experiments-20261120T205644Z/before_candidate_verification/shared",
+        "/work/shared",
+        "--remount-ro",
+        "/dev",
+        "--remount-ro",
+        "/proc",
+        "--remount-ro",
+        "/",
+        "--chdir",
+        "/work",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "--setenv",
+        "PATH",
+        "/usr/bin",
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/input/scripts/od05x_isolated_runner.py",
+        "worker"
+      ],
+      "policy_sha256": "9ba7d82e54e1b80c29eb611a652d20d9e8f0c36aea6e95564f200c3e782f5db8",
+      "template_sha256": "78969faac0864c4b1894a806998ec0c8d92792e85d110171d93b77041e26e9aa",
+      "global_launcher_pid": 469,
+      "role": {
+        "mode": "initial"
+      },
+      "shared_class": "OD11_NON_MARKET_SHARED/v1",
+      "isolation_weakened": false,
+      "original_mounts_added": false,
+      "start_utc": "2026-11-20T20:56:44.553928+00:00",
+      "exit_code": 2,
+      "stdout": "{\"state\": \"REFUSED\", \"reason\": \"INPUT_CHANGED\"}\n",
+      "stderr": "",
+      "end_utc": "2026-11-20T20:56:45.056813+00:00",
+      "result": null,
+      "native_probes": {
+        "boundary": {
+          "backend": "bwrap+seccomp/v1",
+          "worker_namespaces": {
+            "mnt": "mnt:[4026532293]",
+            "net": "net:[4026532298]",
+            "pid": "pid:[4026532296]",
+            "user": "user:[4026532357]"
+          },
+          "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+          "verified": true,
+          "source_mounts": "EXACT_READ_ONLY",
+          "no_new_privs": true,
+          "seccomp_mode": 2
+        },
+        "probes": [
+          {
+            "probe": "read",
+            "native_return": -1,
+            "errno": 2,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "write",
+            "native_return": -1,
+            "errno": 30,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "exec",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "tcp",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "dns",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "execve",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "tcp_connect",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "dns_sendto",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "netlink",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "bind",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "listen",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          },
+          {
+            "probe": "accept4",
+            "native_return": -1,
+            "errno": 1,
+            "denied": true,
+            "python_hook": false
+          }
+        ],
+        "local_ipc_control": {
+          "bytes": 16,
+          "errno": 0,
+          "external_network_packets": 0
+        }
+      }
+    }
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/parilrupani/omega-od11-20261120T202901Z/process_suite.py\", line 38, in <module>\n    p=root(phase);attempt=launch(p,'attempt',{'mode':'attempt','phase':phase});waitpaths([p/'shared/reached.json'],[attempt])\n      ^^^^^^^^^^^\n  File \"/home/parilrupani/omega-od11-20261120T202901Z/process_suite.py\", line 35, in root\n    p=O/name;p.mkdir();(p/'shared').mkdir();(p/'shared/NON_MARKET_SHARED.json').write_text('{\"class\":\"OD11_NON_MARKET_SHARED/v1\"}');finish(launch(p,'initial',{'mode':'initial'}));return p\n                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/parilrupani/omega-od11-20261120T202901Z/process_suite.py\", line 21, in finish\n    if not kill and (p.returncode!=0 or r['result'] is None):raise RuntimeError(str(out)+': '+stderr[-1500:])\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: /home/parilrupani/omega-od11-20261120T202901Z/process-experiments-20261120T205644Z/before_candidate_verification/initial: \n"
+}

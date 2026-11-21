@@ -1,0 +1,33 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-70a372d955-manifest.json",
+    "--manifest-sha256",
+    "2b9720fb8ebdd0f6593e9f4b590cd3698957d65063e0bf570d790638cdf9c9a7",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-70a372d955-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/publicationtype-70a372d955/output"
+  ],
+  "start_utc": "2026-11-20T21:10:00.483375+00:00",
+  "end_utc": "2026-11-20T21:10:10.673221+00:00",
+  "seconds": 10.189836274000072,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "publicationtype",
+    "exit_code": 1,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "scripts/od11_structural_experiments.py:223: error: Name \"c\" is not defined  [name-defined]\nscripts/od11_structural_experiments.py:243: error: Name \"c\" is not defined  [name-defined]\nFound 2 errors in 1 file (checked 9 source files)\n"
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "2b9720fb8ebdd0f6593e9f4b590cd3698957d65063e0bf570d790638cdf9c9a7"
+}

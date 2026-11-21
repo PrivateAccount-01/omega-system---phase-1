@@ -1,0 +1,5 @@
+# OD12 approved-release contract — execution not authorized
+
+Consume explicit release identity, profile/version, exact manifest digest, publication/revocation state, financial_as_of and knowledge_cutoff, approved dataset/schema versions, permitted consumer purpose/source-rights scope, price/volume basis, universe/exclusion accounting and exact quality/review/reprocess evidence. Historical resolution must remain version-pinned and return typed reasons for unknown/unpublished/revoked/stale/corrupt/wrong-purpose/blocked/non-market releases.
+
+The delivered resolver supports CONTROL only in NON_MARKET_TEST. Authentic financial publication, original integration and actual approvals remain blocked; OD10 AUDIT/storage selection cannot be substituted. OD12 may develop a fuller read-only consumer contract after separate authorization, retaining these refusal boundaries. No API, strategy consumer, Qlib adapter or live integration is supplied here. Code-only dependency readiness is READY; OD12 execution authorization is NOT_GRANTED.

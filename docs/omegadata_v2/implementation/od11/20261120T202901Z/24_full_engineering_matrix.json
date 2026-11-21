@@ -1,0 +1,1223 @@
+{
+  "collection": {
+    "command": [
+      "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+      "-B",
+      "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+      "launch",
+      "--manifest",
+      "/home/parilrupani/omega-od11-20261120T202901Z/logs/collection-3d33d4a93c-manifest.json",
+      "--manifest-sha256",
+      "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+      "--policy",
+      "/home/parilrupani/omega-od11-20261120T202901Z/logs/collection-3d33d4a93c-policy.json",
+      "--output",
+      "/home/parilrupani/omega-od11-20261120T202901Z/collection-3d33d4a93c/output"
+    ],
+    "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+    "worker_cwd": "/work/repo",
+    "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+    "source_manifest_sha256": "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+    "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "start_utc": "2026-11-20T21:04:36.905582+00:00",
+    "end_utc": "2026-11-20T21:04:42.932159+00:00",
+    "exit_code": 0,
+    "counts": {},
+    "deselected": 0,
+    "evidence_path": "support/commands/collection-3d33d4a93c-command.json",
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532221]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532292]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "classes": {
+    "C": 4,
+    "A": 1573,
+    "B": 4
+  },
+  "commands": {
+    "od11": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11-ee0b770411-manifest.json",
+        "--manifest-sha256",
+        "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11-ee0b770411-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od11-ee0b770411/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:04:01.322185+00:00",
+      "end_utc": "2026-11-20T21:04:26.265458+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 62
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od11-ee0b770411-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532223]",
+          "net": "net:[4026532228]",
+          "pid": "pid:[4026532226]",
+          "user": "user:[4026532291]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "collection": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/collection-3d33d4a93c-manifest.json",
+        "--manifest-sha256",
+        "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/collection-3d33d4a93c-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/collection-3d33d4a93c/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "37e8704d8539b96ba858baea896542c719b4071aa6ac457b13956b3da0564fd6",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:04:36.905582+00:00",
+      "end_utc": "2026-11-20T21:04:42.932159+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/collection-3d33d4a93c-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532221]",
+          "net": "net:[4026532228]",
+          "pid": "pid:[4026532226]",
+          "user": "user:[4026532292]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "A": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/A-3aac7a0f35-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/A-3aac7a0f35-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/A-3aac7a0f35/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:05.113880+00:00",
+      "end_utc": "2026-11-20T21:08:07.879429+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 1561,
+        "skipped": 12
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/A-3aac7a0f35-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532224]",
+          "net": "net:[4026532229]",
+          "pid": "pid:[4026532227]",
+          "user": "user:[4026532293]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "diagnostic": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/diagnostic-0489cad258-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/diagnostic-0489cad258-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/diagnostic-0489cad258/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:08:08.177381+00:00",
+      "end_utc": "2026-11-20T21:10:00.199903+00:00",
+      "exit_code": 1,
+      "counts": {
+        "passed": 1561,
+        "failed": 4,
+        "skipped": 12
+      },
+      "deselected": 4,
+      "evidence_path": "support/commands/diagnostic-0489cad258-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532223]",
+          "net": "net:[4026532228]",
+          "pid": "pid:[4026532226]",
+          "user": "user:[4026532292]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "publicationtype": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-857dd78c60-manifest.json",
+        "--manifest-sha256",
+        "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/publicationtype-857dd78c60-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/publicationtype-857dd78c60/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-21T13:25:24.440677+00:00",
+      "end_utc": "2026-11-21T13:25:34.127287+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/publicationtype-857dd78c60-command.json",
+      "boundary": null
+    },
+    "mypy": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/mypy-b97f89e66f-manifest.json",
+        "--manifest-sha256",
+        "4f649f2cca28ab10d88561c109b5b75353e2df57d8e5c4bdec5fef1eedea61d8",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/mypy-b97f89e66f-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/mypy-b97f89e66f/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "4f649f2cca28ab10d88561c109b5b75353e2df57d8e5c4bdec5fef1eedea61d8",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:02:54.840889+00:00",
+      "end_utc": "2026-11-20T21:03:16.830680+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/mypy-b97f89e66f-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532221]",
+          "net": "net:[4026532226]",
+          "pid": "pid:[4026532224]",
+          "user": "user:[4026532290]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "pip": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/pip-1315c05bb2-manifest.json",
+        "--manifest-sha256",
+        "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/pip-1315c05bb2-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/pip-1315c05bb2/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-21T13:25:40.853416+00:00",
+      "end_utc": "2026-11-21T13:25:43.524711+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/pip-1315c05bb2-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532223]",
+          "net": "net:[4026532228]",
+          "pid": "pid:[4026532226]",
+          "user": "user:[4026532293]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "compile": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/compile-94b63f3eb8-manifest.json",
+        "--manifest-sha256",
+        "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/compile-94b63f3eb8-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/compile-94b63f3eb8/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-21T13:25:38.658127+00:00",
+      "end_utc": "2026-11-21T13:25:40.719708+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/compile-94b63f3eb8-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532223]",
+          "net": "net:[4026532228]",
+          "pid": "pid:[4026532226]",
+          "user": "user:[4026532293]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od10": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od10-168c139c16-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od10-168c139c16-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od10-168c139c16/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:09.661972+00:00",
+      "end_utc": "2026-11-20T21:06:23.948206+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 106
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od10-168c139c16-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532291]",
+          "net": "net:[4026532298]",
+          "pid": "pid:[4026532296]",
+          "user": "user:[4026532357]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od09": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od09-6c72ec40a4-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od09-6c72ec40a4-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od09-6c72ec40a4/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:24.143726+00:00",
+      "end_utc": "2026-11-20T21:06:33.667930+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 83
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od09-6c72ec40a4-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532294]",
+          "net": "net:[4026532299]",
+          "pid": "pid:[4026532297]",
+          "user": "user:[4026532359]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "stagea": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/stagea-c749382469-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/stagea-c749382469-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/stagea-c749382469/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:33.875465+00:00",
+      "end_utc": "2026-11-20T21:06:41.081757+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 37
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/stagea-c749382469-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532221]",
+          "net": "net:[4026532297]",
+          "pid": "pid:[4026532295]",
+          "user": "user:[4026532356]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od08": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od08-67df8952d8-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od08-67df8952d8-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od08-67df8952d8/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:41.352032+00:00",
+      "end_utc": "2026-11-20T21:06:50.794452+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 92
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od08-67df8952d8-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532221]",
+          "net": "net:[4026532297]",
+          "pid": "pid:[4026532295]",
+          "user": "user:[4026532356]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od07": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od07-070e72623c-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od07-070e72623c-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od07-070e72623c/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:51.016203+00:00",
+      "end_utc": "2026-11-20T21:06:59.029421+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 100
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od07-070e72623c-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532221]",
+          "net": "net:[4026532297]",
+          "pid": "pid:[4026532295]",
+          "user": "user:[4026532356]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od07final": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od07final-ff159aee7c-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od07final-ff159aee7c-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od07final-ff159aee7c/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:06:59.278069+00:00",
+      "end_utc": "2026-11-20T21:07:09.863577+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 84
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od07final-ff159aee7c-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532222]",
+          "net": "net:[4026532298]",
+          "pid": "pid:[4026532296]",
+          "user": "user:[4026532489]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "foundation": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/foundation-03a2bb9abc-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/foundation-03a2bb9abc-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/foundation-03a2bb9abc/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:07:10.070064+00:00",
+      "end_utc": "2026-11-20T21:07:21.387989+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 87
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/foundation-03a2bb9abc-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532222]",
+          "net": "net:[4026532297]",
+          "pid": "pid:[4026532295]",
+          "user": "user:[4026532358]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od06": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od06-283529e305-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od06-283529e305-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od06-283529e305/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:07:21.689241+00:00",
+      "end_utc": "2026-11-20T21:07:29.812426+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 66
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/od06-283529e305-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532222]",
+          "net": "net:[4026532297]",
+          "pid": "pid:[4026532295]",
+          "user": "user:[4026532356]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "parser": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/parser-cd658cc904-manifest.json",
+        "--manifest-sha256",
+        "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/parser-cd658cc904-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/parser-cd658cc904/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "95a79116e5098c87e4ff6f8ebf0895cf6ef3fcab6670f5f5e18827441636cb40",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-20T21:07:30.122098+00:00",
+      "end_utc": "2026-11-20T21:07:38.499411+00:00",
+      "exit_code": 0,
+      "counts": {
+        "passed": 170,
+        "skipped": 1
+      },
+      "deselected": 0,
+      "evidence_path": "support/commands/parser-cd658cc904-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532357]",
+          "net": "net:[4026532362]",
+          "pid": "pid:[4026532360]",
+          "user": "user:[4026532421]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    },
+    "od11perf": {
+      "command": [
+        "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+        "-B",
+        "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+        "launch",
+        "--manifest",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-2594c459fa-manifest.json",
+        "--manifest-sha256",
+        "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+        "--policy",
+        "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-2594c459fa-policy.json",
+        "--output",
+        "/home/parilrupani/omega-od11-20261120T202901Z/od11perf-2594c459fa/output"
+      ],
+      "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+      "worker_cwd": "/work/repo",
+      "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+      "source_manifest_sha256": "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+      "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+      "start_utc": "2026-11-21T13:25:34.267167+00:00",
+      "end_utc": "2026-11-21T13:25:38.529625+00:00",
+      "exit_code": 0,
+      "counts": {},
+      "deselected": 0,
+      "evidence_path": "support/commands/od11perf-2594c459fa-command.json",
+      "boundary": {
+        "backend": "bwrap+seccomp/v1",
+        "worker_namespaces": {
+          "mnt": "mnt:[4026532222]",
+          "net": "net:[4026532227]",
+          "pid": "pid:[4026532225]",
+          "user": "user:[4026532291]"
+        },
+        "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+        "verified": true,
+        "source_mounts": "EXACT_READ_ONLY",
+        "no_new_privs": true,
+        "seccomp_mode": 2
+      }
+    }
+  },
+  "ruff": {
+    "argv": [
+      "/usr/bin/bwrap",
+      "--unshare-all",
+      "--die-with-parent",
+      "--new-session",
+      "--cap-drop",
+      "ALL",
+      "--clearenv",
+      "--ro-bind",
+      "/usr",
+      "/usr",
+      "--symlink",
+      "usr/lib",
+      "/lib",
+      "--symlink",
+      "usr/lib64",
+      "/lib64",
+      "--ro-bind",
+      "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+      "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+      "--proc",
+      "/proc",
+      "--dev",
+      "/dev",
+      "--tmpfs",
+      "/tmp",
+      "--ro-bind",
+      "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/src",
+      "/repo/src",
+      "--ro-bind",
+      "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts",
+      "/repo/scripts",
+      "--ro-bind",
+      "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/tests",
+      "/repo/tests",
+      "--ro-bind",
+      "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/pyproject.toml",
+      "/repo/pyproject.toml",
+      "--chdir",
+      "/repo",
+      "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/ruff",
+      "check",
+      "--no-cache",
+      "src/omegadata",
+      "scripts",
+      "tests"
+    ],
+    "start_utc": "2026-11-21T13:25:23.953614+00:00",
+    "end_utc": "2026-11-21T13:25:24.025214+00:00",
+    "elapsed_seconds": 0.0715977609999996,
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": "",
+    "scope": "STATIC_ONLY read-only data-free source mounts, no original mount; does not certify child execution policy"
+  },
+  "actual_B_failures": [
+    "tests/unit/test_adjustment_reference_corpus.py::test_reference_corpus_official_nse_source_pack_cases",
+    "tests/unit/test_universe_manager.py::test_seed_pack_backfill_reproduces_reference_snapshots",
+    "tests/unit/test_universe_manager.py::test_seed_pack_preserves_knowledge_vs_effective_date_semantics",
+    "tests/unit/test_universe_manager.py::test_seed_pack_backfill_works_with_production_autoflush_setting"
+  ],
+  "C": {
+    "count": 4,
+    "executed": 0,
+    "status": "NOT_RUN_AUTHORIZATION_AND_AUTHENTIC_INPUT_REQUIRED"
+  },
+  "legacy_reports": [
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_api_threshold_enforcement",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_verification_and_terminal_endpoints",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_empty_meeting_rows_are_not_promoted_to_corporate_actions",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_ensure_instrument_is_idempotent_before_flush",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_nse_request_workaround_can_fall_back_to_curl",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_nse_request_workaround_passes_bootstrapped_cookies_to_fallbacks",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_download_manager_reuses_cached_immutable_artifact",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_download_manager_falls_back_to_seed_cache_when_canonical_missing",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_nse_buyback_is_classified_without_unclassified_fallback",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_nse_subject_parsing_extracts_core_corporate_action_parameters",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_side_feed_loaders_persist_structured_rows",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_release_manager_builds_signed_release_artifact",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_run_track_b_preserves_failed_cross_source_validation_penalty",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_run_track_b_requires_explicit_market_proxy",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_bhavcopy_loader_preserves_official_ohlc",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_bhavcopy_loader_supports_current_bse_primary_schema",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bhavcopy_loaders_populate_identity_adjusted_fields",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_nse_fo_loader_supports_udiff_zip_payload",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_download_manager_stores_versioned_immutable_artifacts",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_prices_endpoint_requires_canonical_exchange_when_primary_missing",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_prices_endpoint_does_not_mix_exchanges_and_defaults_to_primary_exchange",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_prices_endpoint_excludes_synthetic_market_data_from_non_audit_contexts",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_publication_status_blocks_forward_series_and_reprocess_workflow",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_false_positive_resolution_unblocks_without_reprocess",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_complete_reprocess_requires_pending_request_artifact",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_run_track_a_requires_bse_bhavcopy",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_candidate_extraction_uses_live_page_patterns",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_candidate_extraction_supports_relative_paths",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_candidate_detection_allows_bse_subdomains",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_source_registry_primary_format_is_csv",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_zip_payload_validation_checks_contents",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_bse_zip_payload_validation_selects_expected_member_by_date",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_review_policy_cache_reloads_on_file_change",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_skips_configured_holidays",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_treats_special_session_as_trading_day",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_treats_weekend_special_session_as_trading_day",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_degrades_without_explicit_year_coverage",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_coverage_status_warns_near_expiry",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_loads_maintenance_metadata_from_config",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_statuses_include_supported_exchanges_without_coverage",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_missing_config_still_reports_supported_exchange_statuses",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_trading_calendar_invalid_config_reports_invalid_state",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_pipeline_and_api.py::test_manual_review_open_listing_marks_sla_breach",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_effective_date_membership_logic",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_delisted_removed_from_future_universe",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_reconstruction_confidence_pre2010",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_seed_pack_validation_handles_missing_symbol_mapping_without_crashing",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_seed_pack_backfill_is_non_destructive_until_validation_passes",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_remove_membership_raises_for_missing_active_row",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_universe_manager.py::test_reconstruct_pre2010_validates_required_columns",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_cross_source_validator_uses_loaded_tolerance_policy",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_corporate_action_matcher_uses_policy_thresholds",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_release_readiness_blocks_on_overdue_review",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_release_readiness_requires_pipeline_success_and_nse_equity_probe",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_release_readiness_checks_adjusted_ohlcv_and_release_bundle",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_release_readiness_does_not_treat_instrument_scope_reviews_as_open_release_blockers",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    },
+    {
+      "nodeid": "tests/unit/test_validation_policies.py::test_manual_review_service_refreshes_existing_instrument_scope_review",
+      "outcome": "passed",
+      "when": "call",
+      "reason": null
+    }
+  ],
+  "original_expectations_preserved": true,
+  "source_scope": "Full A and diagnostic pinned final application/test code; later changes only to anonymous experiment harness were separately typed, compiled and executed",
+  "historical_OD10_baseline": {
+    "status": "ARCHIVED_NOT_FRESH",
+    "A_passed": 1499,
+    "A_skipped": 12,
+    "focused": 106
+  },
+  "windows_native": "NOT_VERIFIED;12 original platform-specific skips preserved"
+}

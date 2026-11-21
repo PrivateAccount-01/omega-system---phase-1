@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "actual_kill_checkpoints": 6,
+  "checkpoint_names": [
+    "before_candidate_verification",
+    "after_candidate_verification",
+    "after_manifest_installation",
+    "before_catalog_transaction",
+    "during_catalog_transaction",
+    "after_catalog_commit_before_acknowledgement"
+  ],
+  "reader_visibility": "Only complete old or complete new selection; postcommit preack is already visible",
+  "restart": "Identical operation retry returns original outcome; earlier manifest digest unchanged",
+  "evidence": "support/process",
+  "certification": "PROCESS_TERMINATION_NOT_HARDWARE_POWER_LOSS",
+  "financial_rows": 0
+}

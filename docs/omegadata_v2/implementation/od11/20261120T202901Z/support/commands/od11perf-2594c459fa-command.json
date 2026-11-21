@@ -1,0 +1,110 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-2594c459fa-manifest.json",
+    "--manifest-sha256",
+    "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-2594c459fa-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/od11perf-2594c459fa/output"
+  ],
+  "start_utc": "2026-11-21T13:25:34.267167+00:00",
+  "end_utc": "2026-11-21T13:25:38.529625+00:00",
+  "seconds": 4.262464875999999,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "od11perf",
+    "exit_code": 0,
+    "counts": {},
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    },
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "rows": [
+      {
+        "evaluations": 1,
+        "datasets": 1,
+        "required_evidence_records": 1,
+        "files": 1,
+        "creation_seconds": 0.7404978989999975,
+        "evaluation_seconds": 0.040312612999997555,
+        "promotion_seconds": 0.029581084000000146,
+        "resolution_seconds": 0.011014309000000111,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 1740,
+        "catalog_bytes": 180224
+      },
+      {
+        "evaluations": 4,
+        "datasets": 2,
+        "required_evidence_records": 4,
+        "files": 1,
+        "creation_seconds": 0.06580217299999802,
+        "evaluation_seconds": 0.12790461799999875,
+        "promotion_seconds": 0.04553169300000093,
+        "resolution_seconds": 0.01618981300000044,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 2121,
+        "catalog_bytes": 200704
+      },
+      {
+        "evaluations": 8,
+        "datasets": 2,
+        "required_evidence_records": 8,
+        "files": 1,
+        "creation_seconds": 0.08827049799999998,
+        "evaluation_seconds": 0.3256121539999981,
+        "promotion_seconds": 0.045476130999997366,
+        "resolution_seconds": 0.018626600999997578,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 2121,
+        "catalog_bytes": 217088
+      }
+    ],
+    "financial_rows": 0,
+    "limitations": "One/two required datasets, one/four/eight evidence records, repeated evaluations 1/4/8; one Parquet file per candidate; no exchange-scale claim"
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "76ef3e38d4ef3533fe4d049da1f4b2a66cd383c00aeced8eeebf86ae24a79a85"
+}

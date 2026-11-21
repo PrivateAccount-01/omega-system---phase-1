@@ -1,0 +1,5 @@
+# OD09 review and reprocessing integration
+
+Reuse ReviewRevision, CorrectionRevision, ReprocessRequest, ReprocessCompletion, ReviewerAttestation and UpstreamProof. ImpactScope is an independently declared output/dataset scope; it does not infer completeness from registered reverse edges. The verifier reconciles exact correction, review, affected records/dependencies/output identities and independently replayed OD07/OD08 proofs. Candidate versions must actually adopt required replacements.
+
+A complete anonymous control may pass structural reconciliation but remains financially ineligible. Missing/unknown impact coverage, open critical review, unverified correction, wrong old output, incomplete replacement set and unsupported proofs refuse. Pinned reviews are inspected independently of green producer reports. Persisted reprocess references remain blocking until independent publication-purpose impact/authority evidence is established; COMPLETED_UNVERIFIED cannot clear a financial gate. No actual reprocessing or human approval was performed.

@@ -1,0 +1,107 @@
+{
+  "cwd": "/home/parilrupani/omega-od11-20261120T202901Z",
+  "worker_cwd": "/work/repo",
+  "argv": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od11-20261120T202901Z/staged/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-b5a6edf505-manifest.json",
+    "--manifest-sha256",
+    "616b1b34ab617feb3b836dfd614b30bced1df6f46f5cd2c7f2d0c003476884e9",
+    "--policy",
+    "/home/parilrupani/omega-od11-20261120T202901Z/logs/od11perf-b5a6edf505-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od11-20261120T202901Z/od11perf-b5a6edf505/output"
+  ],
+  "start_utc": "2026-11-20T20:55:43.105011+00:00",
+  "end_utc": "2026-11-20T20:55:46.510379+00:00",
+  "seconds": 3.405364953000003,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "worker_result": {
+    "job": "od11perf",
+    "exit_code": 0,
+    "counts": {},
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532220]",
+        "net": "net:[4026532226]",
+        "pid": "pid:[4026532224]",
+        "user": "user:[4026532290]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od11-20261120T202901Z/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    },
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "rows": [
+      {
+        "evaluations": 1,
+        "datasets": 1,
+        "files": 1,
+        "creation_seconds": 0.8644405050000046,
+        "evaluation_seconds": 0.0681796229999918,
+        "promotion_seconds": 0.04631712599999105,
+        "resolution_seconds": 0.014774517999995851,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 1740,
+        "catalog_bytes": 180224
+      },
+      {
+        "evaluations": 4,
+        "datasets": 1,
+        "files": 1,
+        "creation_seconds": 0.14955971000000545,
+        "evaluation_seconds": 0.15135074700000928,
+        "promotion_seconds": 0.040548661999991964,
+        "resolution_seconds": 0.017045766999984835,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 1740,
+        "catalog_bytes": 180224
+      },
+      {
+        "evaluations": 8,
+        "datasets": 1,
+        "files": 1,
+        "creation_seconds": 0.08732458299999735,
+        "evaluation_seconds": 0.22984765199998947,
+        "promotion_seconds": 0.04176741799997785,
+        "resolution_seconds": 0.017438216999977385,
+        "query_plan": [
+          [
+            3,
+            0,
+            0,
+            "SEARCH release_evidence USING COVERING INDEX candidate_evidence (candidate=?)"
+          ]
+        ],
+        "manifest_bytes": 1740,
+        "catalog_bytes": 180224
+      }
+    ],
+    "financial_rows": 0,
+    "limitations": "One dataset; repeated evaluation sizes 1,4,8; no exchange-scale claim"
+  },
+  "source_commit": "5ffa115bc976f462a1a9b3dadae135af55887eb0",
+  "source_manifest_sha256": "616b1b34ab617feb3b836dfd614b30bced1df6f46f5cd2c7f2d0c003476884e9"
+}
