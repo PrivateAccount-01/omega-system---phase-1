@@ -1,0 +1,62 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/compile-7c907adc-manifest.json",
+    "--manifest-sha256",
+    "dba615b91a87d302e00f1875497c306177d7a5fed3faecfe611ee88745127f13",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/compile-7c907adc-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/compile-7c907adc"
+  ],
+  "input_manifest_digest": "dba615b91a87d302e00f1875497c306177d7a5fed3faecfe611ee88745127f13",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T20:02:29.284550+00:00",
+  "end_utc": "2026-12-06T20:02:31.718004+00:00",
+  "seconds": 2.4334524319999957,
+  "exit_code": 0,
+  "result": {
+    "job": "compile",
+    "start_utc": "2026-12-06T20:02:31.470605+00:00",
+    "end_utc": "2026-12-06T20:02:31.699587+00:00",
+    "elapsed_seconds": 0.22897583100001384,
+    "exit_code": 0,
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "",
+    "collected": [],
+    "reports": [],
+    "deselected": [],
+    "counts": {},
+    "guard_denials": {},
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532223]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532220]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/compile-7c907adc"
+}

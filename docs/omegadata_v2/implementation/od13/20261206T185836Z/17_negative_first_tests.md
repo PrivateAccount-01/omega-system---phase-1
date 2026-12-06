@@ -1,0 +1,5 @@
+# Negative-first verification
+
+Focused tests cover deterministic IDs, changed semantic inputs, denied operations, unknown/closed/special calendar claims, timezone/corrections, missing/future/stale dependencies, concurrent claims, stale epochs, restart/budgets/dead letters, persisted checkpoints, complete backfill counts, local alerts, safe labels, output/type/resource refusal, unrelated DB preservation, independent canonical commitments and benchmark denominator/authority guards. SIGKILL tests cover all seven requested checkpoints. Hypothesis adds exact rational and temporal controls; three explicit mutants are killed. These are anonymous controls and same-agent engineering review, not independent human financial acceptance. Initial failing tests/type/lint/adapter attempts remain in command evidence.
+
+Evidence: [focused results](18_focused_test_results.json), [matrix](19_full_engineering_matrix.json), [source](source/), and [benchmark charter](../../../benchmarks/benchmark_charter.v1.md).

@@ -1,0 +1,115 @@
+{
+  "amendments": "Any changed shape, denominator or policy requires v2 and justification before evaluation; do not overwrite v1",
+  "frozen_at": "2026-12-06T19:04:14.305912+00:00",
+  "resource_budget": {
+    "WSL_RAM_cap_bytes": 4294967296,
+    "batch_records_max": 1000,
+    "memory_process_bytes": 1073741824,
+    "pending_tasks_max": 10000,
+    "scheduler_task_sizes": [
+      100,
+      1000,
+      10000
+    ],
+    "structural_disk_budget_bytes": 536870912,
+    "structural_job_timeout_seconds": 300,
+    "structural_repetitions": 3,
+    "workers_max": 2
+  },
+  "schema_version": "od.bench.workloads/v1",
+  "synthetic_market_histories_forbidden": true,
+  "universe_definition_status": "BLOCKED: independent historical top-500 liquidity methodology must be reconciled to missing benchmark report before financial evaluation; no current constituents or invented session calendar",
+  "workloads": {
+    "AUTHENTIC_FULL_HISTORY": {
+      "cache": "COLD_PRIMARY",
+      "class": "AUTHORIZED_ORIGINAL_FINANCIAL",
+      "end_date": "2026-12-06",
+      "mandatory_stages": [
+        "parsing",
+        "identity_calendar",
+        "corporate_actions",
+        "adjustments",
+        "historical_universe",
+        "reconciliation",
+        "canonical_storage",
+        "required_release_verification"
+      ],
+      "mode": "FULL_REBUILD",
+      "start_date": "2016-01-01",
+      "state": "BLOCKED_AUTHORIZATION"
+    },
+    "CONCURRENT_CONSUMER_QUERY": {
+      "class": "AUTHORIZED_ORIGINAL_FINANCIAL",
+      "concurrency": [
+        1,
+        2,
+        4
+      ],
+      "failure_accounting": "Timeouts included at timeout duration and counted as errors; an error or timeout prevents latency PASS. Report p50/p95/p99 of all requests, never success-only.",
+      "repetitions_per_shape": 1000,
+      "shapes": {
+        "bounded_export": {
+          "records": 10000,
+          "separate_throughput_gate": true
+        },
+        "multi_instrument": {
+          "instruments": 10,
+          "records": 10000
+        },
+        "paginated_observations": {
+          "page_size": 100,
+          "pages": 10
+        },
+        "pit_revision": {
+          "records": 1000
+        },
+        "provenance": {
+          "records": 100
+        },
+        "single_instrument_history": {
+          "records": 1000
+        },
+        "universe": {
+          "instruments": 500,
+          "records": 10000
+        }
+      },
+      "state": "BLOCKED_AUTHORIZATION",
+      "timeout_seconds": 5,
+      "timing_includes": [
+        "authorization",
+        "release_resolution",
+        "integrity_verification",
+        "query",
+        "serialization"
+      ]
+    },
+    "CORRECTION_REPROCESS": {
+      "class": "AUTHORIZED_ORIGINAL_FINANCIAL",
+      "state": "BLOCKED_AUTHORIZATION"
+    },
+    "INCREMENTAL_DAILY_UPDATE": {
+      "class": "AUTHORIZED_ORIGINAL_FINANCIAL",
+      "state": "BLOCKED_AUTHORIZATION"
+    },
+    "LARGE_STRUCTURAL": {
+      "class": "ANONYMOUS_NON_MARKET",
+      "record_counts": [
+        1000000
+      ]
+    },
+    "MEDIUM_STRUCTURAL": {
+      "class": "ANONYMOUS_NON_MARKET",
+      "record_counts": [
+        100000
+      ]
+    },
+    "SMALL_STRUCTURAL": {
+      "class": "ANONYMOUS_NON_MARKET",
+      "record_counts": [
+        1000,
+        10000
+      ]
+    }
+  }
+}

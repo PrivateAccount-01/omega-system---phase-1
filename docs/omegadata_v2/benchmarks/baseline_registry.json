@@ -1,0 +1,23 @@
+{
+  "assurance_semantics_required": true,
+  "baselines": [
+    {
+      "id": "prior_exact_decimal",
+      "scope": "code-only structural equivalence; not financial oracle",
+      "state": "NOT_EXECUTED"
+    },
+    {
+      "id": "yfinance",
+      "state": "BLOCKED_AUTHORIZATION",
+      "use": "comparison only; semantic comparability and license/rights not established"
+    },
+    {
+      "id": "authorized_broker",
+      "state": "BLOCKED_AUTHORIZATION",
+      "use": "comparison only; none selected/provisioned"
+    }
+  ],
+  "benchmark_provider_product_use_authorized": false,
+  "same_event_set_required": true,
+  "schema_version": "od.bench.baselines/v1"
+}

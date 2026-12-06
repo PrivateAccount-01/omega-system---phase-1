@@ -1,0 +1,436 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13-35123538-manifest.json",
+    "--manifest-sha256",
+    "531d3dfe29025d420a978beb28e85a065fa5383362ffdde2e94132dcd01be811",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13-35123538-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13-35123538"
+  ],
+  "input_manifest_digest": "531d3dfe29025d420a978beb28e85a065fa5383362ffdde2e94132dcd01be811",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T19:31:34.211486+00:00",
+  "end_utc": "2026-12-06T19:31:42.832406+00:00",
+  "seconds": 8.655815673,
+  "exit_code": 0,
+  "result": {
+    "job": "od13",
+    "exit_code": 0,
+    "start_utc": "2026-12-06T19:31:36.296512+00:00",
+    "end_utc": "2026-12-06T19:31:42.575085+00:00",
+    "seconds": 6.313482870000001,
+    "counts": {
+      "passed": 61
+    },
+    "reports": [
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[source_policy_revision-1111111111111111111111111111111111111111111111111111111111111111]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[calendar_snapshot_digest-2222222222222222222222222222222222222222222222222222222222222222]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[knowledge_cutoff-value2]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[executor_version-executor/v2]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[instrument_partition-partition-2]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[calendar_version-calendar/v2]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_task_digest_independent_literal_serialization",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_schedule_idempotent_restart_and_operation_conflict",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[REGULAR-VERIFIED_SESSION-ELIGIBLE]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[SPECIAL-VERIFIED_SPECIAL_SESSION-ELIGIBLE]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[CLOSED-VERIFIED_CLOSED_SESSION-WAITING_FOR_REVIEW]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_unknown_and_later_calendar_correction",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_all_pending_source_permissions_remain_blocked",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph0-DEPENDENCY_CYCLE]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph1-DEPENDENCY_MISSING]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph2-DEPENDENCY_CYCLE]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_dependency_output_digest_schema_future_and_status",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_missing_dependency_can_be_refreshed_only_after_committed_output",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_concurrent_claim_single_winner",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_expired_lease_stale_worker_fenced_at_commit_and_ack",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_completion_requires_verified_durable_effect",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[SOURCE_RIGHTS_DENIED]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[SOURCE_AUTHORITY_UNKNOWN]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[INVALID_MANIFEST]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[FINANCIAL_HARD_BLOCK]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[PRODUCTION_PUBLICATION_DISABLED]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_bounded_retry_survives_restart_preserves_failed_attempts",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_retry_deadline_and_policy_identity",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_checkpoint_restart_fencing_and_no_regression",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_unverified_window_tail_is_blocked",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_batch_budget_refuses_before_any_schedule",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_runner_emits_only_bounded_stage_metrics",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_missing_parent_never_invokes_executor",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_postcommit_recovery_never_reinvokes_executor",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_backfill_every_session_counted_and_restart",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_local_alert_dedup_review_no_webhook",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_resource_backpressure_worker_and_output_limits",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[definition]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[operation]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[transition]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[attempt]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[attempt_event]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[effect]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[alert]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_plan]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_session]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_event]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[release_observation]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_no_automatic_operational_construction_and_publication",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[None-False-at0-NOT_EXPECTED_YET]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[None-False-at1-EXPECTED_MISSING]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available2-False-at2-AVAILABLE_UNVERIFIED]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available3-True-at3-AVAILABLE_VERIFIED]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available4-True-at4-STALE]",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_unknown_timing_denial_and_metrics_labels",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_benchmark_denominators_uncertainty_and_failed_requests",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_exact_od10_commit_reference_verified",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_rights_missing_price_refuses_and_dividend_basis_separate",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_verified_previous_session_skips_closed_control_dates",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_benchmark_framework_refuses_structural_certification_and_partial_gate",
+        "outcome": "passed",
+        "reason": null
+      },
+      {
+        "nodeid": "tests/unit/test_od13_orchestration.py::test_benchmark_framework_empty_assurance_and_latency_failures",
+        "outcome": "passed",
+        "reason": null
+      }
+    ],
+    "collected": [
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[source_policy_revision-1111111111111111111111111111111111111111111111111111111111111111]",
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[calendar_snapshot_digest-2222222222222222222222222222222222222222222222222222222222222222]",
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[knowledge_cutoff-value2]",
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[executor_version-executor/v2]",
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[instrument_partition-partition-2]",
+      "tests/unit/test_od13_orchestration.py::test_semantic_revisions_change_identity[calendar_version-calendar/v2]",
+      "tests/unit/test_od13_orchestration.py::test_task_digest_independent_literal_serialization",
+      "tests/unit/test_od13_orchestration.py::test_schedule_idempotent_restart_and_operation_conflict",
+      "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[REGULAR-VERIFIED_SESSION-ELIGIBLE]",
+      "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[SPECIAL-VERIFIED_SPECIAL_SESSION-ELIGIBLE]",
+      "tests/unit/test_od13_orchestration.py::test_explicit_calendar_holiday_special_timezone[CLOSED-VERIFIED_CLOSED_SESSION-WAITING_FOR_REVIEW]",
+      "tests/unit/test_od13_orchestration.py::test_unknown_and_later_calendar_correction",
+      "tests/unit/test_od13_orchestration.py::test_all_pending_source_permissions_remain_blocked",
+      "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph0-DEPENDENCY_CYCLE]",
+      "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph1-DEPENDENCY_MISSING]",
+      "tests/unit/test_od13_orchestration.py::test_invalid_graph_refused[graph2-DEPENDENCY_CYCLE]",
+      "tests/unit/test_od13_orchestration.py::test_dependency_output_digest_schema_future_and_status",
+      "tests/unit/test_od13_orchestration.py::test_missing_dependency_can_be_refreshed_only_after_committed_output",
+      "tests/unit/test_od13_orchestration.py::test_concurrent_claim_single_winner",
+      "tests/unit/test_od13_orchestration.py::test_expired_lease_stale_worker_fenced_at_commit_and_ack",
+      "tests/unit/test_od13_orchestration.py::test_completion_requires_verified_durable_effect",
+      "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[SOURCE_RIGHTS_DENIED]",
+      "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[SOURCE_AUTHORITY_UNKNOWN]",
+      "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[INVALID_MANIFEST]",
+      "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[FINANCIAL_HARD_BLOCK]",
+      "tests/unit/test_od13_orchestration.py::test_hard_denial_not_retried[PRODUCTION_PUBLICATION_DISABLED]",
+      "tests/unit/test_od13_orchestration.py::test_bounded_retry_survives_restart_preserves_failed_attempts",
+      "tests/unit/test_od13_orchestration.py::test_retry_deadline_and_policy_identity",
+      "tests/unit/test_od13_orchestration.py::test_checkpoint_restart_fencing_and_no_regression",
+      "tests/unit/test_od13_orchestration.py::test_unverified_window_tail_is_blocked",
+      "tests/unit/test_od13_orchestration.py::test_batch_budget_refuses_before_any_schedule",
+      "tests/unit/test_od13_orchestration.py::test_runner_emits_only_bounded_stage_metrics",
+      "tests/unit/test_od13_orchestration.py::test_missing_parent_never_invokes_executor",
+      "tests/unit/test_od13_orchestration.py::test_postcommit_recovery_never_reinvokes_executor",
+      "tests/unit/test_od13_orchestration.py::test_backfill_every_session_counted_and_restart",
+      "tests/unit/test_od13_orchestration.py::test_local_alert_dedup_review_no_webhook",
+      "tests/unit/test_od13_orchestration.py::test_resource_backpressure_worker_and_output_limits",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[definition]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[operation]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[transition]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[attempt]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[attempt_event]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[effect]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[alert]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_plan]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_session]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[backfill_event]",
+      "tests/unit/test_od13_orchestration.py::test_append_only_records_cannot_be_deleted[release_observation]",
+      "tests/unit/test_od13_orchestration.py::test_no_automatic_operational_construction_and_publication",
+      "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[None-False-at0-NOT_EXPECTED_YET]",
+      "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[None-False-at1-EXPECTED_MISSING]",
+      "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available2-False-at2-AVAILABLE_UNVERIFIED]",
+      "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available3-True-at3-AVAILABLE_VERIFIED]",
+      "tests/unit/test_od13_orchestration.py::test_freshness_distinguishes_expectation_and_authenticity[available4-True-at4-STALE]",
+      "tests/unit/test_od13_orchestration.py::test_unknown_timing_denial_and_metrics_labels",
+      "tests/unit/test_od13_orchestration.py::test_benchmark_denominators_uncertainty_and_failed_requests",
+      "tests/unit/test_od13_orchestration.py::test_exact_od10_commit_reference_verified",
+      "tests/unit/test_od13_orchestration.py::test_rights_missing_price_refuses_and_dividend_basis_separate",
+      "tests/unit/test_od13_orchestration.py::test_verified_previous_session_skips_closed_control_dates",
+      "tests/unit/test_od13_orchestration.py::test_benchmark_framework_refuses_structural_certification_and_partial_gate",
+      "tests/unit/test_od13_orchestration.py::test_benchmark_framework_empty_assurance_and_latency_failures"
+    ],
+    "stdout_stderr": ".............................................................            [100%]\n61 passed in 5.64s\n",
+    "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": [
+      "Linux",
+      "DESKTOP-G96JGD1",
+      "6.18.58.1-microsoft-standard-WSL2",
+      "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+      "x86_64"
+    ],
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532222]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13-35123538"
+}

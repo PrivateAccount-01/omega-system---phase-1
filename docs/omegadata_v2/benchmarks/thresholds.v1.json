@@ -1,0 +1,169 @@
+{
+  "definition_version": "1.0.0",
+  "duplicate_id_resolution": "B9 and B14 retain both user requirements under distinct submetric keys; all 16 gates mandatory",
+  "retrospective_lowering_forbidden": true,
+  "schema_version": "od.bench.thresholds/v1",
+  "source": "Current user: OMEGADATA MANDATORY SCALABILITY AND BENCHMARK ACCEPTANCE DIRECTIVE, 2026-12-07",
+  "thresholds": [
+    {
+      "benchmark_id": "B1",
+      "direction": "min",
+      "floor": 0.99,
+      "inclusive": true,
+      "stretch": 0.999,
+      "target": 0.995,
+      "title": "Split/bonus exact factors",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B2",
+      "direction": "min",
+      "floor": 0.95,
+      "inclusive": true,
+      "stretch": 0.995,
+      "target": 0.98,
+      "title": "Rights/cash dividend factors",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B3",
+      "direction": "min",
+      "floor": 0.85,
+      "inclusive": true,
+      "stretch": 0.97,
+      "target": 0.93,
+      "title": "FINAL demerger/merger within relative +/-0.5%",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B4",
+      "direction": "max",
+      "floor": 0.01,
+      "inclusive": true,
+      "stretch": 0.001,
+      "target": 0.005,
+      "title": "False-confidence rate",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B5",
+      "direction": "min",
+      "floor": 0.85,
+      "inclusive": true,
+      "stretch": 0.97,
+      "target": 0.92,
+      "title": "Positive assurance coverage",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B6",
+      "direction": "min",
+      "floor": 0.85,
+      "inclusive": true,
+      "stretch": 0.97,
+      "target": 0.93,
+      "title": "Missed-event recall",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B7",
+      "direction": "min",
+      "floor": 0.5,
+      "inclusive": true,
+      "stretch": 0.85,
+      "target": 0.7,
+      "title": "Flag precision",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B8",
+      "direction": "min",
+      "floor": 3,
+      "inclusive": true,
+      "stretch": 10,
+      "target": 5,
+      "title": "Wrong-but-confident reduction",
+      "unit": "fold"
+    },
+    {
+      "benchmark_id": "B9_PIT",
+      "direction": "max",
+      "floor": 0,
+      "inclusive": true,
+      "stretch": 0,
+      "target": 0,
+      "title": "PIT leaks",
+      "unit": "count"
+    },
+    {
+      "benchmark_id": "B9_DELISTED",
+      "direction": "min",
+      "floor": 0.98,
+      "inclusive": true,
+      "stretch": 1,
+      "target": 0.995,
+      "title": "Delisted coverage",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B10",
+      "direction": "min",
+      "floor": 1,
+      "inclusive": true,
+      "stretch": 1,
+      "target": 1,
+      "title": "Reproducibility",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B11",
+      "direction": "max",
+      "floor": 172800,
+      "inclusive": true,
+      "stretch": 21600,
+      "target": 86400,
+      "title": "Freshness p95",
+      "unit": "seconds"
+    },
+    {
+      "benchmark_id": "B12",
+      "direction": "min",
+      "floor": 0.98,
+      "inclusive": true,
+      "stretch": 0.999,
+      "target": 0.995,
+      "title": "Historical universe coverage",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B13",
+      "direction": "max",
+      "floor": 3600,
+      "inclusive": true,
+      "stretch": 300,
+      "target": 900,
+      "title": "Authentic full-history full rebuild",
+      "unit": "seconds"
+    },
+    {
+      "benchmark_id": "B14_RELEASE",
+      "direction": "min",
+      "floor": 0.98,
+      "inclusive": true,
+      "stretch": 0.999,
+      "target": 0.995,
+      "title": "Release success",
+      "unit": "ratio"
+    },
+    {
+      "benchmark_id": "B14_API",
+      "direction": "max",
+      "floor": 0.5,
+      "inclusive": true,
+      "stretch": 0.1,
+      "target": 0.25,
+      "title": "Consumer query p95",
+      "unit": "seconds"
+    }
+  ]
+}

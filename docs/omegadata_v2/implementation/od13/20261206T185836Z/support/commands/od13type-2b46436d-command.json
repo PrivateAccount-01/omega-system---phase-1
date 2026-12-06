@@ -1,0 +1,66 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-2b46436d-manifest.json",
+    "--manifest-sha256",
+    "620d3e2a96893c9a1cbe6886decfe78a9eb24c030285210f0b918a8d3c6acab2",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-2b46436d-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-2b46436d"
+  ],
+  "input_manifest_digest": "620d3e2a96893c9a1cbe6886decfe78a9eb24c030285210f0b918a8d3c6acab2",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T19:55:22.098217+00:00",
+  "end_utc": "2026-12-06T19:55:30.690959+00:00",
+  "seconds": 8.592744814,
+  "exit_code": 1,
+  "result": {
+    "job": "od13type",
+    "exit_code": 1,
+    "start_utc": "2026-12-06T19:55:23.404419+00:00",
+    "end_utc": "2026-12-06T19:55:28.538276+00:00",
+    "seconds": 5.133839583999999,
+    "counts": {},
+    "reports": [],
+    "collected": [],
+    "stdout_stderr": "src/omegadata/orchestration/compatibility.py:59: error: Skipping analyzing \"pyarrow\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nsrc/omegadata/orchestration/compatibility.py:60: error: Skipping analyzing \"pyarrow.parquet\": module is installed, but missing library stubs or py.typed marker  [import-untyped]\nsrc/omegadata/orchestration/compatibility.py:60: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports\nFound 2 errors in 1 file (checked 9 source files)\n\n",
+    "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": [
+      "Linux",
+      "DESKTOP-G96JGD1",
+      "6.18.58.1-microsoft-standard-WSL2",
+      "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+      "x86_64"
+    ],
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532223]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532292]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-2b46436d"
+}

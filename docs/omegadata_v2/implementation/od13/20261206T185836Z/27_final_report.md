@@ -1,0 +1,15 @@
+# OD13 engineering and benchmark report
+
+**OD13 selected code-only engineering: PASS. Security clearance, authentic financial acceptance and production integration: BLOCKED. Benchmark certification: false.**
+
+Branch feature/od01-source-rights; reviewed HEAD 5e5059f7ea68c0902d13bb5ed777b47ef84339ad; accepted parent ffb5532d6fee6c379711f2c8d62ad76b6292fdac. Native 79-file OD12 delivery and 3,880 source identities verified; 57 baseline consumer tests reproduced. Source changes are delivered in [source](source/) and a [byte-replayed patch](support/implementation.patch); original application remains unchanged. No commit/push/signing or cleanup occurred.
+
+Implemented deterministic typed jobs, pure verified-calendar plans, live source-operation checks, bounded SQLite queue/transactions, immutable attempts/transitions/effects/checkpoints, fenced acknowledgements, bounded retry/dead-letter/review, exact dependencies, session accounting, explicit freshness, bounded metrics/local alerts, canonical scope verification and read-only upstream adapters. Benchmark charter/thresholds/workloads/oracles/registries and scorecard are preregistered; no authentic measurement is invented.
+
+Actual focused: {'passed': 66}. Actual full engineering A: {'passed': 1684, 'skipped': 12}. Actual unchanged diagnostic: {'passed': 1684, 'failed': 4, 'skipped': 12}, C deselected 4, exactly the prior four B failures. All targeted upstream suites preserve expectations. Full-source mypy, pip check, compileall and final Ruff pass. Seven actual SIGKILL crash points and 32 two-process concurrent tasks pass. Hypothesis controls: {'exact_rights': 100, 'knowledge_time': 100}; three explicit mutants killed. Review is same-agent, not independent human financial acceptance.
+
+Structural processing reaches 1,000/10,000/100,000/1,000,000 anonymous records; scheduler planning reaches 100/1,000/10,000 tasks with measured claim/commit/retry/concurrency/recovery/progress costs. Planning and computation are reported separately. Arrow pruning and exact Decimal comparison tools plus existing consumer costs are measured. No synthetic market history, authentic backfill or B13/B14 product acceptance is claimed.
+
+Unresolved risks: **P1 production gates** for suspect tracked credential material (validity/use UNKNOWN) and both reproduced unselected legacy rights defects; missing authentic corpus, source decisions, oracle/heldout identities, required observation period and benchmark report/universe details. P2 limitations include finite structural samples, local SQLite/one-host scope, conservative verification rescans, no Windows native containment certification and no power-loss certification. The selected code-only route identifies no unresolved P0/P1 defect after remediation, but this is not whole-repository financial clearance.
+
+Single next phase approval: review the sealed delivery and separately authorize OD14 code-only security/evidence work if desired. Security owner actions and authentic/production authorization remain independent gates. **Stop after OD13; OD14 was not executed.**

@@ -1,0 +1,88 @@
+{
+  "packages": [
+    {
+      "package": "duckdb",
+      "filename": "duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/0d/3e/da0560077b09e964a42c9e4ec735610aaf24e8f010aa46d33c3ef62760e1/duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "39ffeb136abed770a496e5592a464f18a07b1543e7ddb1ff6453215e179f1647",
+      "size": 24944619,
+      "license_files": {
+        "duckdb-2.0.1.dist-info/licenses/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "duckdb-2.0.1.dist-info/licenses/LICENSE": "075c33400ffcb0c586dd106a029d3e733e9da3693f8fcb9cebfc651c8a2f14e3"
+      },
+      "scope": "COMPARISON_AND_TEST_ONLY_NOT_PRODUCT_ADOPTION"
+    },
+    {
+      "package": "polars",
+      "filename": "polars-2.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/03/bd/f7e92f928be51649fb5ab5b230a5a1ff86c43402836b8989d16c6491fe75/polars-2.2.0-py3-none-any.whl",
+      "sha256": "892770de126ceb0233e7dee9084c69bd49dd3c8939f90c4a53eb7b5dc735d60f",
+      "size": 1031193,
+      "license_files": {
+        "polars-2.2.0.dist-info/licenses/LICENSE": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4"
+      },
+      "scope": "COMPARISON_AND_TEST_ONLY_NOT_PRODUCT_ADOPTION"
+    },
+    {
+      "package": "hypothesis",
+      "filename": "hypothesis-6.170.29-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/09/6e/65639b3d8def23cf19e0ce6237278d471a4e4a8e1bbdacf7e645d9e88118/hypothesis-6.170.29-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "bd7a26e6582618d2a4683182c5535b5358c1b07c3b1e83bc83ef705cbed26d4c",
+      "size": 1171862,
+      "license_files": {
+        "hypothesis-6.170.29.dist-info/licenses/LICENSE.txt": "ac89037bac63550644dce8cf32c6765e5fab9dc1a1ce94b89f8a805f341a6750"
+      },
+      "scope": "COMPARISON_AND_TEST_ONLY_NOT_PRODUCT_ADOPTION"
+    },
+    {
+      "package": "sortedcontainers",
+      "filename": "sortedcontainers-2.4.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/32/46/9cb0e58b2deb7f82b84065f37f3bffeb12413f947f9388e4cac22c4621ce/sortedcontainers-2.4.0-py2.py3-none-any.whl",
+      "sha256": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0",
+      "size": 29575,
+      "license_files": {
+        "sortedcontainers-2.4.0.dist-info/LICENSE": "1db7cae7fce6452e2e608e401a0f953e0133e4c2d75db69fb8ae851d2086f5b6"
+      },
+      "scope": "COMPARISON_AND_TEST_ONLY_NOT_PRODUCT_ADOPTION"
+    },
+    {
+      "package": "polars-runtime-32",
+      "filename": "polars_runtime_32-2.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/f8/45a4df9586584f0ed5e5f06b684e7b1e83fa1e38eb1b67efd73647c07f66/polars_runtime_32-2.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "4e5aea725db862ebbaf7f54511d0b2a89b40c8e8fcf6b4ba8cd61331579c9ba9",
+      "size": 52143061,
+      "license_files": {
+        "polars_runtime_32-2.2.0.dist-info/licenses/LICENSE": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4"
+      },
+      "scope": "COMPARISON_AND_TEST_ONLY_NOT_PRODUCT_ADOPTION"
+    }
+  ],
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--find-links",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels",
+    "--only-binary=:all:",
+    "--require-hashes",
+    "--no-deps",
+    "--target",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-tools",
+    "-r",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock",
+    "--disable-pip-version-check",
+    "--no-compile"
+  ],
+  "exit_code": 0,
+  "stdout": "Looking in links: /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels\nProcessing /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels/duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock (line 1))\nProcessing /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels/polars-2.2.0-py3-none-any.whl (from -r /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock (line 2))\nProcessing /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels/hypothesis-6.170.29-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock (line 3))\nProcessing /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels/sortedcontainers-2.4.0-py2.py3-none-any.whl (from -r /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock (line 4))\nProcessing /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-wheels/polars_runtime_32-2.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /home/parilrupani/omega-od13-20261206T185836Z-r1/candidate-requirements.lock (line 5))\nInstalling collected packages: sortedcontainers, polars-runtime-32, polars, hypothesis, duckdb\nSuccessfully installed duckdb-2.0.1 hypothesis-6.170.29 polars-2.2.0 polars-runtime-32-2.2.0 sortedcontainers-2.4.0\n",
+  "stderr": "",
+  "accepted_runtime_modified": false,
+  "network_hosts": [
+    "pypi.org",
+    "files.pythonhosted.org"
+  ],
+  "data_sources_accessed": false
+}

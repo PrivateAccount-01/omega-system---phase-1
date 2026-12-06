@@ -1,0 +1,25 @@
+{
+    "incident_id":  "OD13-SEC-20261206T183837Z",
+    "detected_commit":  "5e5059f7ea68c0902d13bb5ed777b47ef84339ad",
+    "detected_at":  "2026-12-06T18:42:09.9612267Z",
+    "affected_path_classes":  [
+                                  "GnuPG private-key directory",
+                                  "OpenPGP revocation-certificate directory",
+                                  "GnuPG credential/trust store"
+                              ],
+    "exposure_classification":  "CONFIRMED_TRACKED_SUSPECT_SECRET_PATHS; content/credential validity not inspected; remote reachability UNKNOWN",
+    "credential_validity_status":  "UNKNOWN",
+    "signing_usage_status":  "LEGACY_LOCAL_SIGNING_CODE_CONFIRMED; actual affected-key use UNKNOWN",
+    "repository_access_review_status":  "UNKNOWN",
+    "owner_decision_required":  true,
+    "remote_cleanup_status":  "NOT_EXECUTED",
+    "credential_rotation_status":  "NOT_EXECUTED",
+    "production_impact_status":  "UNKNOWN",
+    "repository_visibility":  "UNKNOWN",
+    "latest_added_private_key_paths":  2,
+    "latest_added_revocation_paths":  1,
+    "parent_private_key_paths":  2,
+    "parent_revocation_paths":  1,
+    "fingerprint_inference":  "NOT_PERFORMED",
+    "contents_accessed":  false
+}

@@ -1,0 +1,11 @@
+# OD13 final blocked-run report
+
+Result: BLOCKED at B01/B02/B06/B07. Two independent WSL launch attempts failed with Wsl/Service/E_UNEXPECTED. No native clean workspace, full receipt verification, containment proof or reproducible prior tests can be established. The Windows 79-file receipt diagnostic finds 2 exact files and 77 LF-only matches; this is not sealed-source execution clearance. The preparatory bootstrap references uncleared OD05XR1 and was not executed. Do not substitute a clone, recursive copy or Git archive of the mixed tree.
+
+Completed: metadata-only incident record, owner packet, preventative ignore proposal, executable filename-only detector and negative structural controls, exact baseline diagnostics, explicit acceptance states and evidence seal. Not completed: OD13 application implementation, application tests, benchmarks, patch replay and OD14 handoff readiness. No application engineering PASS is claimed.
+
+Risks: potentially high-severity suspect credential exposure (validity/production impact UNKNOWN); P1 baseline/isolation verification blocker; P2 content-disguised secrets are outside structural detector coverage; historical access and remote cleanup unknown. No new dependency adopted. No original financial rows verified; 13 pending source-policy records remain blocked. B/C test classifications unchanged. No test failure converted to skip.
+
+Commands/results: [command evidence](19_full_engineering_matrix.json), [baseline gate](03_clean_baseline_verification.json), [hygiene tests](support/hygiene-selftest.txt). Metadata-only commands do not constitute financial or orchestration tests. Same-agent review only; no independent human acceptance.
+
+Minimal unblock: restore Ubuntu WSL startup and access to the exact sealed OD12 receipt, staged source and existing runtime so Stage B can be independently verified. Owner security remediation is a distinct gate for publication and integration. Stop here; no commit, push, signing, key rotation, history rewrite, original-data access or OD14 execution.

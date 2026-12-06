@@ -1,0 +1,66 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-97942397-manifest.json",
+    "--manifest-sha256",
+    "429a056f2fe77df052b02f3e9e7f3dab414838471a9ca718c9611d7586507553",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-97942397-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-97942397"
+  ],
+  "input_manifest_digest": "429a056f2fe77df052b02f3e9e7f3dab414838471a9ca718c9611d7586507553",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T19:24:51.102334+00:00",
+  "end_utc": "2026-12-06T19:25:01.372967+00:00",
+  "seconds": 10.270648842000014,
+  "exit_code": 0,
+  "result": {
+    "job": "od13type",
+    "exit_code": 0,
+    "start_utc": "2026-12-06T19:24:52.643583+00:00",
+    "end_utc": "2026-12-06T19:24:58.803065+00:00",
+    "seconds": 6.159487128999956,
+    "counts": {},
+    "reports": [],
+    "collected": [],
+    "stdout_stderr": "Success: no issues found in 7 source files\n\n",
+    "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": [
+      "Linux",
+      "DESKTOP-G96JGD1",
+      "6.18.58.1-microsoft-standard-WSL2",
+      "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+      "x86_64"
+    ],
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532223]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532292]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-97942397"
+}

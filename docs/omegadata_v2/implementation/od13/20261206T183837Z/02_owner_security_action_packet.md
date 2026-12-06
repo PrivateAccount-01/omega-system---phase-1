@@ -1,0 +1,12 @@
+# Accountable owner action packet - no actions executed
+
+Publication and operational integration remain BLOCKED. Assign an accountable incident owner and security reviewer; preserve the existing incident state. Do not attach private-key or revocation contents to this record.
+
+1. Determine ownership and intended scope through an approved secure credential inventory. Establish identities independently; filenames are not verified public-key fingerprints. Record whether these are retired, disposable or active credentials and whether passphrase protection exists, without sharing private material.
+2. Review GitHub visibility, present/historical collaborators, team permissions, deploy keys, automation tokens, forks, clones, CI artifacts/caches and available access logs. Record evidence retention limits. Do not assert every collaborator accessed these objects.
+3. Identify release-signing, verification, CI/manual release callers and downstream trust roots. Map signatures to independently established public identities and assess affected historical releases. A cryptographically valid signature alone does not establish financial acceptance.
+4. Decide revocation versus retirement with the key owner, considering dependent verification and archival trust. Approve replacement identities and secure storage outside the repository. Separately authorize any revocation, rotation or trust-root change; none is done here.
+5. Approve a repository-maintenance plan for current tracked paths and reachable history, forks/caches and remote artifacts as applicable. Freeze publication until reviewed. Back up incident evidence under owner-controlled access. Explicit approval is required before deleting remote objects, rewriting history or force-pushing; an ignore patch is insufficient.
+6. Verify replacement signing/verification in a separately approved nonproduction procedure, review historical signature consequences, obtain owner sign-off and independently re-scan the publication tree/history before lifting the gate.
+
+Required owner decisions: identity/ownership, credential disposition, dependent trust remediation, repository cleanup scope, access-review conclusion and production-impact determination. Status for each: UNKNOWN / NOT_EXECUTED. Incident significance: potentially high; actual production impact UNKNOWN.

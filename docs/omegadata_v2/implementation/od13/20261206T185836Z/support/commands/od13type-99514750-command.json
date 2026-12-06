@@ -1,0 +1,66 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-99514750-manifest.json",
+    "--manifest-sha256",
+    "f5ad711cd0cc1e2efe1f357024f4c18ca27622ab82b99cafcd20210964c31a9f",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/od13type-99514750-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-99514750"
+  ],
+  "input_manifest_digest": "f5ad711cd0cc1e2efe1f357024f4c18ca27622ab82b99cafcd20210964c31a9f",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T19:31:43.492454+00:00",
+  "end_utc": "2026-12-06T19:31:55.751313+00:00",
+  "seconds": 12.25888072,
+  "exit_code": 1,
+  "result": {
+    "job": "od13type",
+    "exit_code": 1,
+    "start_utc": "2026-12-06T19:31:45.606960+00:00",
+    "end_utc": "2026-12-06T19:31:52.952944+00:00",
+    "seconds": 7.345984497000003,
+    "counts": {},
+    "reports": [],
+    "collected": [],
+    "stdout_stderr": "src/omegadata/orchestration/benchmarks.py:47: error: Returning Any from function declared to return \"dict[str, Any]\"  [no-any-return]\nFound 1 error in 1 file (checked 9 source files)\n\n",
+    "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": [
+      "Linux",
+      "DESKTOP-G96JGD1",
+      "6.18.58.1-microsoft-standard-WSL2",
+      "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+      "x86_64"
+    ],
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532223]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532293]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/od13type-99514750"
+}

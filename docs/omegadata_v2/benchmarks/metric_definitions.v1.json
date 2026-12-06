@@ -1,0 +1,43 @@
+{
+  "assurance_states": [
+    "VERIFIED",
+    "UNVERIFIED",
+    "UNKNOWN"
+  ],
+  "definitions": {
+    "B1": "Independent exact rational/Decimal factor equality for each predeclared split/bonus case; correct cases / all eligible cases. Missing/unimplemented/refused eligible cases remain failures for coverage.",
+    "B10": "Independent clean rebuild pairs with identical canonical data, physical files and immutable content manifest / all rebuild pairs. Volatile execution receipts excluded only by predeclared manifest schema. Minimum 2 independent clean rebuilds per dataset/profile.",
+    "B11": "Nearest-rank p95 of verified official-publication-to-correct-reflection-or-explicit-flag durations. Unknown publication times or unauthorized/missing cases block instead of substituting ingestion time. Report every expected event, late/missing events and observed denominator.",
+    "B12": "Present validated observations / required independent historical top-500 session/listing observations. Known session schedule and predeclared exclusions required. Break down year/exchange/era/instrument status. Unsupported/missing universe rules block.",
+    "B13": "Wall-clock elapsed full rebuild of entire frozen authorized universe from original bytes through every mandatory stage. Queue/wait/stage times included; no cached output reuse. Three cold repetitions, worst must meet limit; warm/incremental reported separately.",
+    "B14_API": "Nearest-rank end-to-end p95 for each predeclared interactive shape and concurrency level; all shapes must meet limit with zero errors/timeouts. Exports report separate throughput/latency, not silently combined with interactive percentiles.",
+    "B14_RELEASE": "SUCCESSFUL_VERIFIED_RELEASE / (EXPECTED_RELEASE instances, including failed, blocked and missed). NO_RELEASE_EXPECTED excluded only by predeclared verified calendar. Actual consecutive 90-day observation ledger required; replay not a substitute. With 90 expected releases target needs 90 successes.",
+    "B2": "Independent exact factor under frozen supported product basis for rights/dividends; correct / all eligible cases. Unsupported mandatory basis blocks acceptance, never silently excluded.",
+    "B3": "Correct FINAL merger/demerger factors within abs(observed-reference)/abs(reference)<=0.005; correct / all eligible cases. Zero references require predeclared explicit handling and cannot be silently dropped.",
+    "B4": "Incorrect VERIFIED assurances / all VERIFIED assurances. Zero positive assurances => INSUFFICIENT_SAMPLE. Independent human/financial oracle determines incorrectness; engine output cannot certify itself.",
+    "B5": "VERIFIED positive assurances / all predeclared eligible evaluation cases. Abstentions/unknown/refusals stay in denominator. Joint B4/B5 gate prevents selective abstention.",
+    "B6": "Matched detected withheld real events / all withheld independently verified real events. Preserve original prices. One-to-one match on exact instrument, verified event session and event type; freeze any wider window in v2 before use.",
+    "B7": "Matched correct flags / all flags in frozen event and genuine non-event windows. Duplicate flags count as false positives after one-to-one matching; zero flags => INSUFFICIENT_SAMPLE.",
+    "B8": "Baseline wrong-but-confident rate / candidate wrong-but-confident rate on matched eligible exposure and comparable assurance semantics. Zero baseline errors or zero candidate errors yields no finite point ratio claim; report counts and bounds; INSUFFICIENT_SAMPLE absent supported bound.",
+    "B9_DELISTED": "Correctly represented required inactive/delisted observations / all independently enumerated required inactive/delisted observations; report instrument and session coverage separately.",
+    "B9_PIT": "Count of observed future-known inputs/results across every predeclared PIT case; any leak fails. Finite zero observations never prove universal leak absence."
+  },
+  "empty_denominator": "INSUFFICIENT_SAMPLE, never PASS",
+  "joint_gate": "Every target, evidence/sample/period/rights/security/production gate required; no speed/correctness tradeoff",
+  "products": [
+    "RAW_OBSERVATIONS",
+    "PRICE_ADJUSTED_SERIES",
+    "TOTAL_RETURN_SERIES",
+    "OTHER_EXPLICITLY_SUPPORTED_BASES"
+  ],
+  "quantile": "nearest-rank ceil(p*n)-1",
+  "schema_version": "od.bench.metrics/v1",
+  "uncertainty": {
+    "B4_min_independent_positive_stretch": 3000,
+    "B4_min_independent_positive_target": 600,
+    "confidence": 0.95,
+    "dependent_rows": "One action or correlated action family is not multiple independent decisions. Retain cluster identities and report effective sample limitations.",
+    "method": "Wilson two-sided interval for descriptive independent binary proportions; exact one-sided Clopper-Pearson upper error bound for B4; cluster-level dependence assessed before counting effective observations",
+    "zero_error_upper_bound": "1 - 0.05 ** (1 / independent_positive_count)"
+  }
+}

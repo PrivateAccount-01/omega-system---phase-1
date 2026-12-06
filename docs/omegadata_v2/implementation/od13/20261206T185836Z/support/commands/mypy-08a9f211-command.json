@@ -1,0 +1,62 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/mypy-08a9f211-manifest.json",
+    "--manifest-sha256",
+    "27c19c90c21c73aae6ee225e7d226451cb0c064c8b423e68ad9d820f98a04f37",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/mypy-08a9f211-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/mypy-08a9f211"
+  ],
+  "input_manifest_digest": "27c19c90c21c73aae6ee225e7d226451cb0c064c8b423e68ad9d820f98a04f37",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T20:06:54.269463+00:00",
+  "end_utc": "2026-12-06T20:07:15.800512+00:00",
+  "seconds": 21.532208403,
+  "exit_code": 0,
+  "result": {
+    "job": "mypy",
+    "start_utc": "2026-12-06T20:06:57.086194+00:00",
+    "end_utc": "2026-12-06T20:07:11.434529+00:00",
+    "elapsed_seconds": 14.343550699999998,
+    "exit_code": 0,
+    "interpreter": "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "stdout_stderr": "Success: no issues found in 121 source files\n \n",
+    "collected": [],
+    "reports": [],
+    "deselected": [],
+    "counts": {},
+    "guard_denials": {},
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532223]",
+        "net": "net:[4026532228]",
+        "pid": "pid:[4026532226]",
+        "user": "user:[4026532292]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    }
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/mypy-08a9f211"
+}

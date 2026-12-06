@@ -1,0 +1,227 @@
+{
+  "exact_command": [
+    "/home/parilrupani/omega-od02v-37b3vimd/venv312/bin/python",
+    "-B",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/development/repo/scripts/od05x_isolated_runner.py",
+    "launch",
+    "--manifest",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/consumerperf-a2e47875-manifest.json",
+    "--manifest-sha256",
+    "fe34d7a87070abe5902326611afb5d6541bfa602212c33ddaa0888a042a17293",
+    "--policy",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/logs/consumerperf-a2e47875-policy.json",
+    "--output",
+    "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/consumerperf-a2e47875"
+  ],
+  "input_manifest_digest": "fe34d7a87070abe5902326611afb5d6541bfa602212c33ddaa0888a042a17293",
+  "runtime": "/home/parilrupani/omega-od02v-37b3vimd/venv312",
+  "platform": [
+    "Linux",
+    "DESKTOP-G96JGD1",
+    "6.18.58.1-microsoft-standard-WSL2",
+    "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "x86_64"
+  ],
+  "start_utc": "2026-12-06T19:32:13.283354+00:00",
+  "end_utc": "2026-12-06T19:32:36.651699+00:00",
+  "seconds": 21.183077687999997,
+  "exit_code": 0,
+  "result": {
+    "job": "consumerperf",
+    "exit_code": 0,
+    "counts": {},
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "measurements": [
+      {
+        "anonymous_records": 10,
+        "setup_seconds": 1.3864630080000069,
+        "release_resolution": {
+          "seconds": 0.057895881999996845,
+          "captured_store_read_calls": 6,
+          "captured_store_bytes": 43190
+        },
+        "manifest_verification": {
+          "seconds": 0.006904433000002541,
+          "captured_store_read_calls": 2,
+          "captured_store_bytes": 19813
+        },
+        "single_record": {
+          "seconds": 0.09934024099999306,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 109757
+        },
+        "first_page": {
+          "seconds": 0.08829548100000295,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 109757
+        },
+        "next_page": null,
+        "provenance": {
+          "seconds": 0.09749394199999983,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 109757
+        },
+        "serialization_seconds": 0.00011015500000155498,
+        "serialized_page_bytes": 10143,
+        "Arrow_export": {
+          "seconds": 0.19424308300000348,
+          "captured_store_read_calls": 28,
+          "captured_store_bytes": 196137
+        },
+        "export_bytes": 7840,
+        "repeat_request": {
+          "seconds": 0.10445856799999831,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 109757
+        },
+        "page_size": 10,
+        "returned_rows": 10,
+        "total_eligible_rows": 10,
+        "files_verified": 1,
+        "files_scanned": 1,
+        "peak_rss_kib": 189828
+      },
+      {
+        "anonymous_records": 100,
+        "setup_seconds": 0.6651875840000088,
+        "release_resolution": {
+          "seconds": 0.11869710099999509,
+          "captured_store_read_calls": 6,
+          "captured_store_bytes": 46940
+        },
+        "manifest_verification": {
+          "seconds": 0.014218941999999402,
+          "captured_store_read_calls": 2,
+          "captured_store_bytes": 21686
+        },
+        "single_record": {
+          "seconds": 0.18690080400000397,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 119134
+        },
+        "first_page": {
+          "seconds": 0.2046116920000003,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 119134
+        },
+        "next_page": {
+          "seconds": 0.2224088050000006,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 119134
+        },
+        "provenance": {
+          "seconds": 0.2620332470000051,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 119134
+        },
+        "serialization_seconds": 0.00012574799998787967,
+        "serialized_page_bytes": 10192,
+        "Arrow_export": {
+          "seconds": 0.6148519559999954,
+          "captured_store_read_calls": 28,
+          "captured_store_bytes": 213014
+        },
+        "export_bytes": 7840,
+        "repeat_request": {
+          "seconds": 0.24851501999999925,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 119134
+        },
+        "page_size": 10,
+        "returned_rows": 10,
+        "total_eligible_rows": 100,
+        "files_verified": 1,
+        "files_scanned": 1,
+        "peak_rss_kib": 197252
+      },
+      {
+        "anonymous_records": 1000,
+        "setup_seconds": 2.205240648,
+        "release_resolution": {
+          "seconds": 0.5035576329999998,
+          "captured_store_read_calls": 6,
+          "captured_store_bytes": 79130
+        },
+        "manifest_verification": {
+          "seconds": 0.08396919800000546,
+          "captured_store_read_calls": 2,
+          "captured_store_bytes": 37779
+        },
+        "single_record": {
+          "seconds": 1.1304453680000108,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 199611
+        },
+        "first_page": {
+          "seconds": 1.1335619399999928,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 199611
+        },
+        "next_page": {
+          "seconds": 1.3020803800000067,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 199611
+        },
+        "provenance": {
+          "seconds": 1.2970764699999933,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 199611
+        },
+        "serialization_seconds": 0.0002305220000096142,
+        "serialized_page_bytes": 10193,
+        "Arrow_export": {
+          "seconds": 2.3708257760000038,
+          "captured_store_read_calls": 28,
+          "captured_store_bytes": 357871
+        },
+        "export_bytes": 7840,
+        "repeat_request": {
+          "seconds": 1.2261612789999958,
+          "captured_store_read_calls": 16,
+          "captured_store_bytes": 199611
+        },
+        "page_size": 10,
+        "returned_rows": 10,
+        "total_eligible_rows": 1000,
+        "files_verified": 1,
+        "files_scanned": 1,
+        "peak_rss_kib": 236700
+      }
+    ],
+    "universe_filter": {
+      "members": 1,
+      "seconds": 0.10726357400000097,
+      "snapshot": "90730011e220bff55a68ef4b2be3633ef9a07c51535a427713de9e974b12779d"
+    },
+    "boundary": {
+      "backend": "bwrap+seccomp/v1",
+      "worker_namespaces": {
+        "mnt": "mnt:[4026532221]",
+        "net": "net:[4026532227]",
+        "pid": "pid:[4026532225]",
+        "user": "user:[4026532291]"
+      },
+      "outside_canary": "/home/parilrupani/omega-od13-20261206T185836Z-r1/NON_MARKET_CANARY",
+      "verified": true,
+      "source_mounts": "EXACT_READ_ONLY",
+      "no_new_privs": true,
+      "seccomp_mode": 2
+    },
+    "authentic_financial_rows_verified": 0,
+    "read_measurement_scope": "CanonicalStore descriptor reads; excludes SQLite/catalog/publication-manifest IO",
+    "limits": {
+      "maximum_rows": 100000,
+      "maximum_files": 64
+    },
+    "limitations": [
+      "Anonymous bookkeeping only; no exchange-scale throughput claim",
+      "Full integrity verification retained for every request; no persistent authorization cache",
+      "PIT keyset page response is deterministic; bounded dataset scope may be decoded again per page",
+      "No network listener or production capability"
+    ]
+  },
+  "stdout": "",
+  "stderr": "",
+  "not_run": "C:4 realdata tests",
+  "evidence_reference": "/home/parilrupani/omega-od13-20261206T185836Z-r1/runs/consumerperf-a2e47875"
+}

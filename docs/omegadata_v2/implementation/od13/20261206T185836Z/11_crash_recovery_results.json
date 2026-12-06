@@ -1,0 +1,202 @@
+{
+  "crash_points": [
+    {
+      "point": "before_task_claim",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 1,
+        "accepted_outputs": 1,
+        "output_before": null,
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 1,
+        "seconds": 0.02417988500000945,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "after_task_claim",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 2,
+        "accepted_outputs": 1,
+        "output_before": null,
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 1,
+        "seconds": 0.02264858699999195,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "during_execution",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 2,
+        "accepted_outputs": 1,
+        "output_before": null,
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 1,
+        "seconds": 0.017483881000003976,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "before_output_commit",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 2,
+        "accepted_outputs": 1,
+        "output_before": null,
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 1,
+        "seconds": 0.01520309100000361,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "after_output_commit_before_ack",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 2,
+        "accepted_outputs": 1,
+        "output_before": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 0,
+        "seconds": 0.017485123000000158,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "during_state_transaction",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 2,
+        "accepted_outputs": 1,
+        "output_before": null,
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 1,
+        "seconds": 0.020744626999999127,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    },
+    {
+      "point": "after_completion_before_ack",
+      "signal": "SIGKILL",
+      "exit_code": -9,
+      "recovery": {
+        "job": "od13crash",
+        "exit_code": 0,
+        "counts": {},
+        "role": {
+          "mode": "recover",
+          "worker": "worker-b"
+        },
+        "states": {
+          "COMPLETED": 1
+        },
+        "attempts": 1,
+        "accepted_outputs": 1,
+        "output_before": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "output_after": "bc888f963f05ca44bb08de19305c9354e0cf30d313c6a29576e50f3d2d1d9072",
+        "executor_calls": 0,
+        "seconds": 0.0030810009999981958,
+        "runtime": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+        "scope": "ANONYMOUS_NON_MARKET",
+        "hardware_power_loss_tested": false
+      },
+      "pass": true
+    }
+  ],
+  "process_concurrency": {
+    "workers": 2,
+    "tasks": 32,
+    "accepted_outputs": 32,
+    "attempts": 32,
+    "PASS": true
+  },
+  "guarantee": "At-least-once attempts with idempotent, fenced and verified durable effects",
+  "hardware_power_loss_tested": false
+}

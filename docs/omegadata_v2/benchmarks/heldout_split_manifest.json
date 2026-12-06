@@ -1,0 +1,10 @@
+{
+  "financial_member_ids_invented": false,
+  "members": [],
+  "minimum_heldout_fraction": 0.3,
+  "missing_manifest_means_no_financial_evaluation": true,
+  "schema_version": "od.bench.split/v1",
+  "seed": "omegadata-bench-v1-20261207",
+  "selection": "Before tuning, group related events, issuers, derived observations and simultaneous actions into indivisible clusters. Stratify by event type/source era/exchange. Rank cluster IDs by SHA256(seed|stratum|cluster_id), select ceil(0.30*clusters) per stratum. Seal actual assignments before any financial evaluation. Cross-stratum correlated clusters must merge and stratification be resolved before assignment.",
+  "state": "BLOCKED_AUTHORIZATION"
+}
